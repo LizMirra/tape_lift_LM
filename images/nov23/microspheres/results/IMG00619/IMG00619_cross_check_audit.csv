@@ -1,0 +1,2496 @@
+Origin,Decision,Reason,Area_px,Agreement,CentroidX,CentroidY
+self,accept,big particle (self outline used),3366,0.567,1547.8,147.5
+self,accept,big particle (self outline used),7001,0.863,2036.5,269.1
+self,accept,big particle (self outline used),3377,0.708,1894.1,591.2
+self,accept,big particle (self outline used),4228,0.994,1754.2,650.9
+self,accept,big particle (self outline used),6126,0.655,2150.2,925.5
+self,accept,big particle (self outline used),4201,1.0,1685.2,908.1
+self,accept,big particle (self outline used),5702,1.0,1555.4,1285.5
+self,accept,big particle (self outline used),3763,1.0,1920.0,1451.3
+self,accept,big particle (self outline used),4148,1.0,1651.5,1697.3
+self,accept,big particle (self outline used),3891,0.999,1484.7,1695.6
+self,reject,not confirmed by background image,2,0.0,368.5,0.0
+self,reject,not confirmed by background image,12,0.0,716.5,0.7
+self,accept,confirmed by both methods,594,0.995,1031.9,11.0
+self,accept,confirmed by both methods,194,0.99,1101.5,2.7
+self,accept,confirmed by both methods,112,0.518,1135.6,3.8
+self,reject,not confirmed by background image,12,0.0,1163.2,0.6
+self,reject,not confirmed by background image,17,0.235,1172.6,0.5
+self,reject,not confirmed by background image,1,0.0,1319.0,0.0
+self,accept,confirmed by both methods,160,0.988,1349.4,3.1
+self,reject,not confirmed by background image,2,0.0,1389.5,0.0
+self,reject,not confirmed by background image,122,0.451,1477.0,6.8
+self,reject,not confirmed by background image,2,0.0,1497.5,0.0
+self,accept,confirmed by both methods,894,0.922,2370.0,20.9
+self,reject,not confirmed by background image,18,0.0,2482.0,1.3
+self,accept,confirmed by both methods,2121,1.0,2565.7,42.7
+self,accept,confirmed by both methods,10,1.0,2715.5,0.8
+self,accept,confirmed by both methods,677,1.0,2759.1,13.0
+self,accept,confirmed by both methods,26,1.0,2799.5,1.2
+self,accept,confirmed by both methods,134,0.858,2871.3,4.7
+self,accept,confirmed by both methods,80,0.863,2954.6,5.0
+self,reject,not confirmed by background image,2,0.0,3012.5,0.0
+self,accept,confirmed by both methods,28,0.929,3044.1,1.0
+self,accept,confirmed by both methods,42,0.5,2702.1,4.9
+self,accept,confirmed by both methods,88,0.932,1381.5,8.0
+self,reject,not confirmed by background image,16,0.0,3131.8,4.5
+self,accept,confirmed by both methods,62,0.887,1214.2,9.0
+self,reject,not confirmed by background image,32,0.375,1269.2,7.9
+self,reject,not confirmed by background image,3,0.0,2927.0,5.0
+self,reject,not confirmed by background image,321,0.355,791.9,16.1
+self,accept,confirmed by both methods,84,0.619,655.4,10.1
+self,reject,not confirmed by background image,64,0.188,2712.7,13.8
+self,accept,confirmed by both methods,527,0.833,3028.4,21.8
+self,reject,not confirmed by background image,24,0.0,1281.5,11.5
+self,accept,confirmed by both methods,742,0.999,1412.1,38.6
+self,reject,not confirmed by background image,25,0.0,1321.2,12.3
+self,accept,confirmed by both methods,187,1.0,1165.3,20.3
+self,accept,confirmed by both methods,388,0.964,2941.9,21.5
+self,reject,not confirmed by background image,103,0.0,295.4,17.8
+self,reject,not confirmed by background image,46,0.0,1257.3,17.3
+self,accept,confirmed by both methods,597,1.0,2846.9,23.3
+self,reject,not confirmed by background image,10,0.0,277.8,15.6
+self,reject,not confirmed by background image,1,0.0,676.0,14.0
+self,reject,not confirmed by background image,11,0.0,827.1,15.4
+self,accept,confirmed by both methods,152,0.572,889.0,20.8
+self,accept,confirmed by both methods,162,0.531,962.4,22.1
+self,accept,confirmed by both methods,53,0.962,1375.9,18.3
+self,accept,confirmed by both methods,142,1.0,2690.2,19.6
+self,reject,not confirmed by background image,8,0.0,684.9,17.1
+self,accept,confirmed by both methods,78,1.0,1344.5,19.7
+self,reject,not confirmed by background image,17,0.0,1484.6,18.8
+self,reject,not confirmed by background image,35,0.4,835.9,20.8
+self,reject,not confirmed by background image,3,0.0,1310.0,19.0
+self,reject,not confirmed by background image,5,0.0,917.2,21.4
+self,accept,confirmed by both methods,180,0.75,724.5,28.0
+self,accept,confirmed by both methods,679,0.985,1230.2,44.9
+self,reject,not confirmed by background image,24,0.0,637.2,26.1
+self,reject,not confirmed by background image,2,0.0,1080.0,24.5
+self,reject,not confirmed by background image,64,0.0,372.9,27.2
+self,reject,not confirmed by background image,28,0.0,926.5,27.2
+self,accept,confirmed by both methods,21,0.762,589.0,28.8
+self,accept,confirmed by both methods,20,1.0,2706.6,30.1
+self,accept,confirmed by both methods,230,1.0,1298.2,34.4
+self,reject,not confirmed by background image,36,0.0,180.5,31.4
+self,accept,confirmed by both methods,210,0.529,689.7,36.0
+self,reject,not confirmed by background image,13,0.0,192.2,30.8
+self,reject,not confirmed by background image,2,0.0,1091.5,30.0
+self,accept,confirmed by both methods,292,1.0,1139.3,38.2
+self,reject,not confirmed by background image,22,0.0,555.5,34.9
+self,accept,confirmed by both methods,60,0.55,628.4,38.8
+self,accept,confirmed by both methods,124,0.919,830.7,46.1
+self,accept,confirmed by both methods,466,0.785,773.2,55.6
+self,accept,confirmed by both methods,106,1.0,2437.3,42.0
+self,accept,confirmed by both methods,726,1.0,2766.6,80.8
+self,accept,confirmed by both methods,399,1.0,1100.3,50.7
+self,reject,not confirmed by background image,19,0.0,2463.7,46.8
+self,reject,not confirmed by background image,69,0.0,453.5,47.6
+self,reject,not confirmed by background image,2,0.0,2454.5,45.0
+self,reject,not confirmed by background image,1,0.0,1276.0,46.0
+self,accept,confirmed by both methods,79,1.0,1314.6,49.7
+self,accept,confirmed by both methods,23,1.0,2675.5,48.2
+self,accept,confirmed by both methods,169,0.982,2863.0,52.5
+self,reject,not confirmed by background image,34,0.0,408.1,50.3
+self,accept,confirmed by both methods,47,0.83,2456.0,50.8
+self,accept,confirmed by both methods,247,0.579,565.7,54.2
+self,reject,not confirmed by background image,75,0.493,2401.6,54.5
+self,reject,not confirmed by background image,1,0.0,419.0,50.0
+self,accept,confirmed by both methods,73,0.767,2757.6,54.1
+self,reject,not confirmed by background image,1,0.0,584.0,51.0
+self,reject,not confirmed by background image,113,0.425,1052.3,57.5
+self,reject,not confirmed by background image,85,0.294,2695.7,55.4
+self,reject,not confirmed by background image,105,0.476,1386.6,56.2
+self,reject,not confirmed by background image,7,0.0,2824.4,52.9
+self,accept,confirmed by both methods,167,0.964,1288.6,58.3
+self,reject,not confirmed by background image,3,0.0,86.3,55.3
+self,accept,confirmed by both methods,16,0.688,2412.6,56.8
+self,reject,not confirmed by background image,189,0.429,1183.0,66.4
+self,accept,confirmed by both methods,79,0.962,920.1,63.4
+self,accept,confirmed by both methods,137,1.0,2815.8,64.0
+self,accept,confirmed by both methods,439,0.866,862.8,67.2
+self,reject,not confirmed by background image,1,0.0,2458.0,59.0
+self,accept,confirmed by both methods,98,0.959,949.7,66.5
+self,reject,not confirmed by background image,76,0.0,3073.0,64.3
+self,accept,confirmed by both methods,29,0.931,2459.6,64.6
+self,accept,confirmed by both methods,288,1.0,2681.6,71.9
+self,reject,not confirmed by background image,130,0.154,286.6,70.3
+self,accept,confirmed by both methods,176,0.693,1380.3,71.2
+self,accept,confirmed by both methods,11,1.0,2453.9,67.6
+self,reject,not confirmed by background image,49,0.102,620.9,69.6
+self,reject,not confirmed by background image,11,0.0,931.7,68.1
+self,reject,not confirmed by background image,68,0.162,999.9,70.3
+self,reject,not confirmed by background image,6,0.0,1270.5,69.5
+self,reject,not confirmed by background image,15,0.0,243.3,71.7
+self,reject,not confirmed by background image,212,0.481,972.1,78.0
+self,accept,confirmed by both methods,43,0.907,2892.7,72.4
+self,accept,confirmed by both methods,84,1.0,2569.7,74.8
+self,reject,not confirmed by background image,132,0.417,2797.0,78.8
+self,reject,not confirmed by background image,5,0.0,3076.0,73.0
+self,accept,confirmed by both methods,315,0.603,428.8,79.7
+self,accept,confirmed by both methods,90,0.956,2486.5,75.0
+self,reject,not confirmed by background image,50,0.0,157.7,77.3
+self,reject,not confirmed by background image,161,0.317,724.4,80.5
+self,accept,confirmed by both methods,9,1.0,1195.2,74.4
+self,reject,not confirmed by background image,25,0.0,1295.0,76.0
+self,reject,not confirmed by background image,160,0.431,1128.5,82.1
+self,accept,confirmed by both methods,43,0.814,1403.8,77.6
+self,accept,confirmed by both methods,572,0.997,1536.5,83.5
+self,reject,not confirmed by background image,6,0.0,2880.5,75.5
+self,accept,confirmed by both methods,15,1.0,1267.0,79.0
+self,accept,confirmed by both methods,8,1.0,1258.5,79.5
+self,accept,confirmed by both methods,79,0.987,1304.3,82.6
+self,accept,confirmed by both methods,315,0.987,1033.4,87.1
+self,accept,confirmed by both methods,116,0.767,2912.8,86.3
+self,accept,confirmed by both methods,14,1.0,2641.7,82.6
+self,accept,confirmed by both methods,502,0.898,3072.2,90.9
+self,reject,not confirmed by background image,2,0.0,1416.5,82.0
+self,accept,confirmed by both methods,249,0.711,2510.4,92.2
+self,accept,confirmed by both methods,113,0.735,391.2,90.3
+self,accept,confirmed by both methods,3,1.0,1241.3,85.3
+self,accept,confirmed by both methods,214,0.991,1004.7,95.2
+self,reject,not confirmed by background image,3,0.0,2633.7,86.3
+self,reject,not confirmed by background image,9,0.0,2670.0,87.7
+self,reject,not confirmed by background image,6,0.0,2811.0,86.5
+self,accept,confirmed by both methods,214,0.752,504.8,95.7
+self,accept,confirmed by both methods,276,0.598,597.0,98.9
+self,reject,not confirmed by background image,55,0.4,1199.6,91.3
+self,reject,not confirmed by background image,1,0.0,2627.0,88.0
+self,accept,confirmed by both methods,88,0.602,2864.4,93.3
+self,reject,not confirmed by background image,38,0.0,1102.3,93.2
+self,reject,not confirmed by background image,38,0.0,280.3,94.7
+self,accept,confirmed by both methods,154,0.669,1508.2,101.9
+self,accept,confirmed by both methods,58,0.81,2669.9,94.8
+self,accept,confirmed by both methods,45,1.0,2701.2,93.5
+self,reject,not confirmed by background image,47,0.468,1270.3,94.9
+self,accept,confirmed by both methods,542,1.0,2655.3,107.2
+self,reject,not confirmed by background image,2,0.0,2681.0,93.5
+self,accept,confirmed by both methods,129,0.519,824.7,100.2
+self,accept,confirmed by both methods,295,0.905,976.9,102.7
+self,accept,confirmed by both methods,360,0.894,705.1,103.9
+self,reject,not confirmed by background image,33,0.364,1209.2,98.6
+self,accept,confirmed by both methods,714,0.994,2889.6,114.5
+self,accept,confirmed by both methods,630,0.989,1150.9,113.7
+self,reject,not confirmed by background image,36,0.222,1537.4,98.7
+self,accept,confirmed by both methods,99,1.0,2728.9,99.7
+self,accept,confirmed by both methods,71,0.676,662.5,102.1
+self,accept,confirmed by both methods,100,0.68,1093.5,102.0
+self,reject,not confirmed by background image,25,0.48,1548.6,100.7
+self,reject,not confirmed by background image,52,0.0,257.3,100.6
+self,reject,not confirmed by background image,4,0.0,937.8,99.8
+self,reject,not confirmed by background image,17,0.0,627.1,101.4
+self,reject,not confirmed by background image,21,0.0,136.9,103.5
+self,reject,not confirmed by background image,138,0.428,465.7,106.3
+self,reject,not confirmed by background image,24,0.0,2810.2,104.2
+self,reject,not confirmed by background image,15,0.0,2834.1,102.4
+self,reject,not confirmed by background image,2,0.0,552.5,102.0
+self,accept,confirmed by both methods,113,0.699,1262.1,106.9
+self,accept,confirmed by both methods,50,0.82,1063.6,107.3
+self,accept,confirmed by both methods,54,1.0,1028.6,108.1
+self,accept,confirmed by both methods,654,0.995,1326.4,134.7
+self,reject,not confirmed by background image,3,0.0,1236.3,107.7
+self,accept,confirmed by both methods,190,0.595,2755.4,115.6
+self,accept,confirmed by both methods,746,0.999,1224.3,130.5
+self,accept,confirmed by both methods,179,0.994,2829.9,115.6
+self,reject,not confirmed by background image,3,0.0,1559.3,109.7
+self,accept,confirmed by both methods,188,0.835,2527.5,118.6
+self,reject,not confirmed by background image,138,0.225,383.6,114.9
+self,accept,confirmed by both methods,300,0.897,796.6,120.1
+self,accept,confirmed by both methods,115,0.652,541.1,117.7
+self,reject,not confirmed by background image,4,0.0,1555.5,112.5
+self,reject,not confirmed by background image,11,0.0,1307.5,114.4
+self,reject,not confirmed by background image,17,0.0,2694.9,115.4
+self,reject,not confirmed by background image,11,0.0,875.9,116.4
+self,accept,confirmed by both methods,83,0.952,902.1,119.9
+self,accept,confirmed by both methods,13,0.692,1270.5,119.4
+self,accept,confirmed by both methods,217,1.0,2569.1,119.2
+self,accept,confirmed by both methods,652,1.0,2728.8,135.5
+self,reject,not confirmed by background image,301,0.495,649.4,127.4
+self,reject,not confirmed by background image,37,0.0,867.5,122.3
+self,reject,not confirmed by background image,7,0.0,824.3,122.0
+self,reject,not confirmed by background image,124,0.0,349.9,126.8
+self,accept,confirmed by both methods,406,0.998,1069.1,133.8
+self,reject,not confirmed by background image,1,0.0,2540.0,124.0
+self,accept,confirmed by both methods,29,1.0,958.9,129.6
+self,reject,not confirmed by background image,65,0.0,1023.9,132.8
+self,accept,confirmed by both methods,239,0.962,928.5,137.8
+self,accept,confirmed by both methods,274,0.635,491.8,138.1
+self,accept,confirmed by both methods,253,0.66,768.3,141.7
+self,accept,confirmed by both methods,300,0.907,856.6,140.7
+self,accept,confirmed by both methods,489,0.865,2636.0,150.9
+self,reject,not confirmed by background image,66,0.152,718.4,142.5
+self,reject,not confirmed by background image,34,0.0,1173.9,142.6
+self,reject,not confirmed by background image,136,0.206,570.9,147.1
+self,reject,not confirmed by background image,5,0.0,589.8,147.4
+self,reject,not confirmed by background image,69,0.0,463.2,151.8
+self,accept,confirmed by both methods,280,0.989,984.7,161.8
+self,reject,not confirmed by background image,2,0.0,1115.5,151.0
+self,reject,not confirmed by background image,4,0.0,1284.5,151.5
+self,accept,confirmed by both methods,88,0.886,2781.3,157.2
+self,accept,confirmed by both methods,88,0.636,813.6,158.4
+self,reject,not confirmed by background image,7,0.0,3065.3,156.4
+self,reject,not confirmed by background image,69,0.493,1133.1,161.7
+self,reject,not confirmed by background image,4,0.0,717.2,159.0
+self,reject,not confirmed by background image,48,0.479,2900.7,160.5
+self,accept,confirmed by both methods,12,1.0,2675.4,159.6
+self,reject,not confirmed by background image,21,0.238,2920.2,160.6
+self,reject,not confirmed by background image,118,0.288,1089.1,166.2
+self,accept,confirmed by both methods,22,0.591,2694.5,162.2
+self,accept,confirmed by both methods,86,0.837,1315.4,165.4
+self,accept,confirmed by both methods,130,0.923,3081.5,166.0
+self,accept,confirmed by both methods,138,0.507,932.0,168.7
+self,reject,not confirmed by background image,1,0.0,1518.0,162.0
+self,reject,not confirmed by background image,7,0.0,890.9,164.4
+self,reject,not confirmed by background image,22,0.0,1041.0,165.2
+self,reject,not confirmed by background image,29,0.0,2663.0,166.2
+self,reject,not confirmed by background image,38,0.0,899.5,167.9
+self,accept,confirmed by both methods,201,0.781,2809.7,171.7
+self,reject,not confirmed by background image,164,0.396,449.7,170.8
+self,accept,confirmed by both methods,106,0.811,667.8,170.2
+self,reject,not confirmed by background image,2,0.0,767.0,166.5
+self,reject,not confirmed by background image,103,0.427,1255.7,172.8
+self,reject,not confirmed by background image,3,0.0,317.7,167.7
+self,reject,not confirmed by background image,84,0.214,1173.7,174.0
+self,reject,not confirmed by background image,148,0.439,871.2,176.9
+self,reject,not confirmed by background image,26,0.0,2672.2,170.7
+self,accept,confirmed by both methods,197,0.538,2707.5,176.7
+self,accept,confirmed by both methods,267,0.764,747.9,176.7
+self,accept,confirmed by both methods,88,0.614,2930.5,173.4
+self,reject,not confirmed by background image,42,0.0,1140.0,174.3
+self,reject,not confirmed by background image,71,0.394,1303.5,174.4
+self,accept,confirmed by both methods,8,1.0,2730.9,173.1
+self,reject,not confirmed by background image,2,0.0,2885.0,173.5
+self,accept,confirmed by both methods,280,0.814,3070.4,188.1
+self,reject,not confirmed by background image,47,0.0,3109.0,175.8
+self,reject,not confirmed by background image,39,0.0,830.0,177.9
+self,reject,not confirmed by background image,21,0.0,2761.9,175.9
+self,reject,not confirmed by background image,5,0.0,409.8,175.4
+self,reject,not confirmed by background image,38,0.316,838.7,179.1
+self,accept,confirmed by both methods,40,1.0,2663.7,180.5
+self,accept,confirmed by both methods,139,0.835,2644.7,185.4
+self,reject,not confirmed by background image,3,0.0,2651.0,178.0
+self,reject,not confirmed by background image,3,0.0,3082.7,177.3
+self,accept,confirmed by both methods,155,0.994,1021.5,183.5
+self,accept,confirmed by both methods,11,0.727,2878.0,179.0
+self,reject,not confirmed by background image,23,0.0,383.2,180.9
+self,accept,confirmed by both methods,333,0.985,1351.7,197.2
+self,accept,confirmed by both methods,3,1.0,2772.3,179.3
+self,accept,confirmed by both methods,279,0.548,1229.9,194.4
+self,accept,confirmed by both methods,79,0.975,1312.2,188.2
+self,reject,not confirmed by background image,46,0.0,1185.8,188.4
+self,accept,confirmed by both methods,58,1.0,2051.2,187.9
+self,accept,confirmed by both methods,5,1.0,2747.2,184.4
+self,reject,not confirmed by background image,26,0.423,1994.0,188.5
+self,reject,not confirmed by background image,15,0.0,304.2,187.6
+self,accept,confirmed by both methods,180,0.694,559.1,193.8
+self,reject,not confirmed by background image,120,0.3,1068.2,194.7
+self,accept,confirmed by both methods,635,0.995,2783.1,203.0
+self,accept,confirmed by both methods,266,0.853,2924.6,200.4
+self,accept,confirmed by both methods,87,0.839,2882.6,195.1
+self,accept,confirmed by both methods,167,0.671,530.9,196.7
+self,reject,not confirmed by background image,5,0.0,788.2,191.8
+self,reject,not confirmed by background image,133,0.459,636.1,198.0
+self,reject,not confirmed by background image,20,0.0,730.9,194.3
+self,accept,confirmed by both methods,222,0.982,903.0,201.9
+self,accept,confirmed by both methods,286,1.0,1108.9,203.6
+self,accept,confirmed by both methods,21,0.857,1130.0,194.0
+self,accept,confirmed by both methods,56,0.821,1194.4,195.2
+self,accept,confirmed by both methods,1166,1.0,2541.4,210.3
+self,accept,confirmed by both methods,30,1.0,1162.5,196.2
+self,accept,confirmed by both methods,434,1.0,2695.4,209.7
+self,reject,not confirmed by background image,2,0.0,971.0,194.5
+self,accept,confirmed by both methods,66,1.0,1145.7,198.7
+self,accept,confirmed by both methods,17,1.0,2265.0,195.6
+self,reject,not confirmed by background image,27,0.0,351.9,196.3
+self,accept,confirmed by both methods,60,0.567,1005.8,199.0
+self,reject,not confirmed by background image,22,0.0,977.5,198.7
+self,reject,not confirmed by background image,9,0.0,2895.6,198.7
+self,reject,not confirmed by background image,72,0.458,685.6,202.6
+self,accept,confirmed by both methods,338,0.976,1276.0,207.4
+self,reject,not confirmed by background image,5,0.0,2825.2,199.6
+self,reject,not confirmed by background image,5,0.0,593.8,200.6
+self,accept,confirmed by both methods,51,0.627,2015.2,204.7
+self,accept,confirmed by both methods,464,0.916,857.8,214.2
+self,accept,confirmed by both methods,43,1.0,2732.9,204.0
+self,reject,not confirmed by background image,34,0.0,2849.6,204.0
+self,reject,not confirmed by background image,97,0.0,53.3,208.9
+self,reject,not confirmed by background image,14,0.0,272.9,206.9
+self,reject,not confirmed by background image,12,0.0,2046.0,207.5
+self,accept,confirmed by both methods,219,0.991,2841.1,216.2
+self,accept,confirmed by both methods,396,0.694,605.2,221.1
+self,reject,not confirmed by background image,171,0.427,1238.6,223.7
+self,accept,confirmed by both methods,18,0.944,1324.9,212.9
+self,accept,confirmed by both methods,288,0.615,515.2,222.5
+self,accept,confirmed by both methods,250,1.0,983.8,224.2
+self,reject,not confirmed by background image,26,0.0,2914.9,216.5
+self,reject,not confirmed by background image,2,0.0,495.0,216.5
+self,accept,confirmed by both methods,138,0.565,733.2,223.3
+self,accept,confirmed by both methods,68,1.0,1059.8,219.5
+self,accept,confirmed by both methods,173,1.0,2573.5,220.7
+self,accept,confirmed by both methods,446,1.0,2896.7,229.6
+self,accept,confirmed by both methods,276,0.54,810.4,229.0
+self,reject,not confirmed by background image,26,0.0,241.2,224.6
+self,accept,confirmed by both methods,154,0.506,392.2,229.0
+self,accept,confirmed by both methods,251,0.745,2679.3,230.8
+self,reject,not confirmed by background image,88,0.409,768.4,228.5
+self,accept,confirmed by both methods,328,0.954,933.2,231.1
+self,reject,not confirmed by background image,76,0.474,256.2,229.0
+self,reject,not confirmed by background image,3,0.0,1168.3,225.3
+self,reject,not confirmed by background image,1,0.0,1183.0,225.0
+self,accept,confirmed by both methods,250,0.664,1351.6,232.9
+self,accept,confirmed by both methods,721,1.0,2550.2,237.4
+self,reject,not confirmed by background image,8,0.0,246.5,228.0
+self,reject,not confirmed by background image,11,0.0,445.4,226.9
+self,accept,confirmed by both methods,7,0.857,1154.7,228.0
+self,accept,confirmed by both methods,12,0.917,1186.1,231.1
+self,reject,not confirmed by background image,30,0.0,430.4,232.7
+self,accept,confirmed by both methods,233,1.0,1138.3,237.2
+self,reject,not confirmed by background image,1,0.0,1286.0,230.0
+self,accept,confirmed by both methods,99,1.0,2827.7,235.1
+self,accept,confirmed by both methods,76,1.0,2616.8,243.3
+self,accept,confirmed by both methods,252,0.825,2599.3,242.6
+self,reject,not confirmed by background image,6,0.0,1297.0,233.5
+self,reject,not confirmed by background image,4,0.0,1158.8,234.8
+self,reject,not confirmed by background image,97,0.247,657.8,238.0
+self,accept,confirmed by both methods,35,0.971,2811.4,237.3
+self,reject,not confirmed by background image,1,0.0,319.0,238.0
+self,reject,not confirmed by background image,10,0.0,692.0,239.2
+self,accept,confirmed by both methods,445,0.946,1221.0,259.7
+self,reject,not confirmed by background image,39,0.359,1834.9,241.8
+self,accept,confirmed by both methods,134,0.993,2771.1,241.1
+self,reject,not confirmed by background image,162,0.235,334.8,243.5
+self,accept,confirmed by both methods,410,0.959,714.4,249.1
+self,accept,confirmed by both methods,376,0.989,1309.0,252.8
+self,accept,confirmed by both methods,66,1.0,1038.1,244.6
+self,accept,confirmed by both methods,8,1.0,1081.5,242.5
+self,reject,not confirmed by background image,32,0.156,2582.3,245.3
+self,accept,confirmed by both methods,16,0.938,1086.3,247.2
+self,reject,not confirmed by background image,14,0.0,2749.9,249.1
+self,reject,not confirmed by background image,74,0.0,492.8,253.2
+self,accept,confirmed by both methods,413,0.828,782.7,263.8
+self,accept,confirmed by both methods,585,1.0,2562.6,274.8
+self,reject,not confirmed by background image,17,0.0,1986.4,251.9
+self,reject,not confirmed by background image,23,0.0,2514.1,252.8
+self,accept,confirmed by both methods,10,1.0,1103.8,253.0
+self,reject,not confirmed by background image,67,0.0,428.7,255.9
+self,reject,not confirmed by background image,128,0.477,1181.3,259.9
+self,accept,confirmed by both methods,188,0.84,2805.6,259.6
+self,reject,not confirmed by background image,13,0.0,2058.2,258.2
+self,accept,confirmed by both methods,6,1.0,2684.5,257.0
+self,accept,confirmed by both methods,598,0.993,2779.6,277.5
+self,reject,not confirmed by background image,11,0.0,975.7,258.8
+self,reject,not confirmed by background image,10,0.0,1082.0,259.5
+self,reject,not confirmed by background image,23,0.0,380.4,260.7
+self,accept,confirmed by both methods,144,0.521,612.8,264.4
+self,accept,confirmed by both methods,99,0.596,401.4,264.2
+self,reject,not confirmed by background image,32,0.0,1155.5,263.4
+self,reject,not confirmed by background image,54,0.0,944.4,265.6
+self,reject,not confirmed by background image,140,0.379,914.9,271.8
+self,accept,confirmed by both methods,62,0.903,2535.7,266.7
+self,reject,not confirmed by background image,1,0.0,385.0,264.0
+self,reject,not confirmed by background image,104,0.048,681.0,269.2
+self,reject,not confirmed by background image,4,0.0,840.2,265.0
+self,reject,not confirmed by background image,17,0.0,968.4,264.9
+self,reject,not confirmed by background image,3,0.0,390.3,266.7
+self,reject,not confirmed by background image,89,0.112,870.1,270.5
+self,accept,confirmed by both methods,125,0.584,2494.2,274.8
+self,reject,not confirmed by background image,1,0.0,270.0,267.0
+self,accept,confirmed by both methods,5,1.0,1116.6,267.8
+self,accept,confirmed by both methods,58,0.69,2009.1,271.1
+self,reject,not confirmed by background image,7,0.0,2575.7,268.0
+self,reject,not confirmed by background image,18,0.0,849.0,269.3
+self,reject,not confirmed by background image,22,0.0,892.3,271.6
+self,reject,not confirmed by background image,2,0.0,1268.5,270.0
+self,accept,confirmed by both methods,27,0.63,2038.5,273.4
+self,reject,not confirmed by background image,22,0.0,2606.2,273.2
+self,reject,not confirmed by background image,26,0.0,1090.0,273.9
+self,accept,confirmed by both methods,33,0.788,1273.6,273.6
+self,reject,not confirmed by background image,186,0.392,475.9,280.3
+self,accept,confirmed by both methods,378,0.635,589.2,282.4
+self,accept,confirmed by both methods,486,1.0,2550.1,299.7
+self,reject,not confirmed by background image,8,0.0,1997.1,275.1
+self,reject,not confirmed by background image,30,0.0,2667.4,276.7
+self,reject,not confirmed by background image,80,0.0,543.0,279.7
+self,accept,confirmed by both methods,9,1.0,1016.7,276.1
+self,reject,not confirmed by background image,33,0.0,1329.4,277.6
+self,reject,not confirmed by background image,5,0.0,2675.2,275.6
+self,accept,confirmed by both methods,26,1.0,2696.5,277.5
+self,accept,confirmed by both methods,215,0.991,1172.6,283.1
+self,accept,confirmed by both methods,42,0.714,2974.5,278.6
+self,accept,confirmed by both methods,178,0.764,3105.7,284.5
+self,reject,not confirmed by background image,14,0.0,508.5,279.7
+self,accept,confirmed by both methods,321,0.832,663.7,286.9
+self,reject,not confirmed by background image,17,0.0,2603.9,280.6
+self,reject,not confirmed by background image,71,0.113,1248.0,286.5
+self,accept,confirmed by both methods,189,1.0,948.8,289.6
+self,reject,not confirmed by background image,4,0.0,1078.2,283.0
+self,accept,confirmed by both methods,36,0.556,1319.0,284.5
+self,reject,not confirmed by background image,11,0.0,844.0,285.0
+self,reject,not confirmed by background image,37,0.216,514.9,287.2
+self,accept,confirmed by both methods,2,0.5,1088.5,284.5
+self,accept,confirmed by both methods,56,0.768,1258.2,288.5
+self,accept,confirmed by both methods,4,0.75,2482.5,285.5
+self,reject,not confirmed by background image,8,0.0,1954.9,286.9
+self,accept,confirmed by both methods,78,0.846,2989.0,288.5
+self,reject,not confirmed by background image,13,0.0,344.4,289.2
+self,accept,confirmed by both methods,282,0.589,2720.5,301.3
+self,accept,confirmed by both methods,204,0.926,864.5,295.9
+self,accept,confirmed by both methods,79,0.759,1102.8,294.7
+self,reject,not confirmed by background image,40,0.0,1322.8,293.1
+self,accept,confirmed by both methods,409,1.0,898.8,303.3
+self,reject,not confirmed by background image,2,0.0,1142.5,292.0
+self,accept,confirmed by both methods,117,0.504,2495.5,300.8
+self,accept,confirmed by both methods,415,0.988,2976.3,305.1
+self,accept,confirmed by both methods,165,1.0,1035.9,299.4
+self,accept,confirmed by both methods,200,0.54,1152.3,299.8
+self,accept,confirmed by both methods,23,1.0,2761.7,297.3
+self,reject,not confirmed by background image,41,0.244,1344.8,300.8
+self,reject,not confirmed by background image,7,0.0,1004.4,300.7
+self,accept,confirmed by both methods,239,0.992,1071.9,313.4
+self,accept,confirmed by both methods,290,0.786,529.2,312.0
+self,reject,not confirmed by background image,16,0.0,972.0,306.5
+self,reject,not confirmed by background image,6,0.0,509.0,307.5
+self,accept,confirmed by both methods,350,1.0,2545.4,317.1
+self,accept,confirmed by both methods,61,0.951,2811.0,311.3
+self,accept,confirmed by both methods,58,0.707,2880.3,311.4
+self,accept,confirmed by both methods,46,0.609,339.7,314.2
+self,accept,confirmed by both methods,330,0.933,791.4,320.3
+self,accept,confirmed by both methods,9,0.889,2779.3,312.9
+self,reject,not confirmed by background image,16,0.0,1148.8,315.4
+self,accept,confirmed by both methods,87,0.517,607.3,319.3
+self,accept,confirmed by both methods,6,1.0,2767.8,316.2
+self,accept,confirmed by both methods,106,0.887,2897.7,320.3
+self,reject,not confirmed by background image,2,0.0,1207.5,316.0
+self,accept,confirmed by both methods,250,0.552,666.3,325.2
+self,accept,confirmed by both methods,130,0.862,828.1,321.5
+self,accept,confirmed by both methods,326,1.0,986.8,328.5
+self,accept,confirmed by both methods,381,1.0,1114.7,329.6
+self,accept,confirmed by both methods,137,0.628,2796.2,324.8
+self,reject,not confirmed by background image,128,0.102,714.6,325.9
+self,accept,confirmed by both methods,348,0.707,1237.0,331.3
+self,reject,not confirmed by background image,19,0.0,2762.0,322.0
+self,accept,confirmed by both methods,220,0.668,753.6,330.4
+self,reject,not confirmed by background image,25,0.0,1184.4,323.0
+self,reject,not confirmed by background image,41,0.0,2867.3,323.0
+self,reject,not confirmed by background image,16,0.0,579.5,323.8
+self,reject,not confirmed by background image,10,0.0,876.5,325.5
+self,accept,confirmed by both methods,818,0.996,1298.8,342.0
+self,accept,confirmed by both methods,846,1.0,2671.9,363.8
+self,accept,confirmed by both methods,45,0.733,1194.7,329.8
+self,reject,not confirmed by background image,110,0.355,239.9,334.6
+self,accept,confirmed by both methods,312,0.997,2779.0,341.4
+self,accept,confirmed by both methods,429,1.0,2879.7,343.1
+self,reject,not confirmed by background image,27,0.0,951.4,333.6
+self,reject,not confirmed by background image,91,0.176,1054.6,334.9
+self,reject,not confirmed by background image,223,0.39,445.4,340.7
+self,accept,confirmed by both methods,29,0.586,853.0,336.7
+self,reject,not confirmed by background image,6,0.0,1980.0,333.5
+self,accept,confirmed by both methods,69,0.841,864.9,338.2
+self,accept,confirmed by both methods,120,0.575,1020.6,338.9
+self,reject,not confirmed by background image,29,0.276,2931.0,337.4
+self,reject,not confirmed by background image,1,0.0,3063.0,336.0
+self,reject,not confirmed by background image,1,0.0,312.0,337.0
+self,reject,not confirmed by background image,22,0.0,1085.6,339.7
+self,accept,confirmed by both methods,295,0.661,591.2,352.4
+self,accept,confirmed by both methods,42,0.571,3074.1,345.5
+self,reject,not confirmed by background image,26,0.462,1238.3,346.3
+self,accept,confirmed by both methods,73,0.822,2945.1,346.5
+self,accept,confirmed by both methods,90,1.0,927.1,348.6
+self,accept,confirmed by both methods,21,0.952,940.6,347.6
+self,reject,not confirmed by background image,66,0.212,297.2,351.3
+self,accept,confirmed by both methods,452,0.761,646.8,362.6
+self,accept,confirmed by both methods,109,1.0,1073.9,354.3
+self,reject,not confirmed by background image,29,0.138,1188.3,354.1
+self,accept,confirmed by both methods,14,0.857,1164.4,352.6
+self,reject,not confirmed by background image,2,0.0,711.0,352.5
+self,accept,confirmed by both methods,350,0.923,3065.6,361.9
+self,reject,not confirmed by background image,8,0.0,850.5,353.5
+self,accept,confirmed by both methods,420,1.0,1039.6,366.7
+self,accept,confirmed by both methods,535,0.721,731.5,374.3
+self,reject,not confirmed by background image,9,0.0,975.6,356.1
+self,accept,confirmed by both methods,451,0.976,2925.1,372.0
+self,accept,confirmed by both methods,10,1.0,2842.3,358.4
+self,reject,not confirmed by background image,3,0.0,1202.7,359.3
+self,accept,confirmed by both methods,62,0.516,2801.9,364.4
+self,accept,confirmed by both methods,73,0.616,2853.5,366.8
+self,reject,not confirmed by background image,5,0.0,2902.8,362.6
+self,accept,confirmed by both methods,127,0.976,1141.7,370.7
+self,accept,confirmed by both methods,507,0.992,1220.9,374.5
+self,reject,not confirmed by background image,14,0.0,389.2,365.7
+self,accept,confirmed by both methods,533,0.942,825.7,374.1
+self,reject,not confirmed by background image,11,0.0,967.9,366.7
+self,reject,not confirmed by background image,25,0.0,2607.0,368.0
+self,reject,not confirmed by background image,6,0.0,1000.0,367.5
+self,accept,confirmed by both methods,287,1.0,2790.5,378.1
+self,accept,confirmed by both methods,14,1.0,2765.5,369.0
+self,reject,not confirmed by background image,80,0.0,486.6,372.6
+self,reject,not confirmed by background image,105,0.048,535.4,373.9
+self,reject,not confirmed by background image,1,0.0,1096.0,369.0
+self,accept,confirmed by both methods,6,1.0,2827.5,369.5
+self,reject,not confirmed by background image,18,0.0,868.3,373.9
+self,reject,not confirmed by background image,39,0.0,892.5,375.4
+self,reject,not confirmed by background image,71,0.0,1281.4,376.1
+self,reject,not confirmed by background image,3,0.0,1296.0,373.0
+self,reject,not confirmed by background image,31,0.258,2535.5,377.2
+self,reject,not confirmed by background image,43,0.256,417.4,377.8
+self,accept,confirmed by both methods,264,1.0,2845.6,383.8
+self,reject,not confirmed by background image,5,0.0,401.4,378.2
+self,accept,confirmed by both methods,166,1.0,2882.7,383.3
+self,accept,confirmed by both methods,48,0.958,986.9,380.9
+self,accept,confirmed by both methods,21,1.0,2734.0,379.3
+self,reject,not confirmed by background image,27,0.0,1082.3,381.8
+self,accept,confirmed by both methods,440,0.964,1110.0,389.2
+self,accept,confirmed by both methods,132,1.0,2821.3,384.9
+self,reject,not confirmed by background image,4,0.0,874.5,380.5
+self,accept,confirmed by both methods,279,0.577,1181.4,392.1
+self,accept,confirmed by both methods,1134,1.0,2487.9,406.2
+self,accept,confirmed by both methods,673,1.0,2575.9,406.3
+self,accept,confirmed by both methods,210,0.943,926.4,390.4
+self,reject,not confirmed by background image,48,0.0,2944.0,390.4
+self,reject,not confirmed by background image,1,0.0,2739.0,387.0
+self,reject,not confirmed by background image,19,0.0,1248.9,389.4
+self,accept,confirmed by both methods,80,0.512,1317.7,392.3
+self,reject,not confirmed by background image,7,0.0,505.0,390.3
+self,accept,confirmed by both methods,114,0.719,2617.5,396.7
+self,reject,not confirmed by background image,4,0.0,3075.8,389.8
+self,reject,not confirmed by background image,169,0.331,966.1,398.2
+self,accept,confirmed by both methods,112,1.0,2733.9,395.3
+self,reject,not confirmed by background image,3,0.0,3069.0,390.0
+self,accept,confirmed by both methods,52,0.827,1259.4,394.5
+self,accept,confirmed by both methods,35,0.657,1300.1,393.7
+self,accept,confirmed by both methods,35,0.914,2538.7,394.6
+self,accept,confirmed by both methods,125,0.784,512.1,398.7
+self,accept,confirmed by both methods,329,1.0,880.9,402.3
+self,accept,confirmed by both methods,119,0.815,3152.1,399.7
+self,accept,confirmed by both methods,95,0.8,2969.9,399.6
+self,reject,not confirmed by background image,108,0.38,1028.5,404.4
+self,accept,confirmed by both methods,12,1.0,2755.8,400.1
+self,reject,not confirmed by background image,35,0.0,1127.3,403.9
+self,reject,not confirmed by background image,46,0.478,1332.3,401.9
+self,reject,not confirmed by background image,8,0.0,2606.1,402.1
+self,reject,not confirmed by background image,24,0.0,999.4,403.8
+self,accept,confirmed by both methods,157,0.924,3068.9,408.8
+self,accept,confirmed by both methods,533,0.771,2439.1,417.5
+self,reject,not confirmed by background image,2,0.0,2936.5,405.0
+self,accept,confirmed by both methods,48,0.625,2774.6,411.2
+self,accept,confirmed by both methods,534,0.993,2952.7,422.7
+self,reject,not confirmed by background image,4,0.0,2527.5,408.5
+self,reject,not confirmed by background image,85,0.0,686.4,416.1
+self,reject,not confirmed by background image,40,0.0,1120.1,416.4
+self,reject,not confirmed by background image,67,0.119,920.8,417.6
+self,reject,not confirmed by background image,17,0.0,778.1,416.6
+self,accept,confirmed by both methods,414,1.0,1160.6,423.9
+self,accept,confirmed by both methods,2,0.5,2741.0,415.5
+self,accept,confirmed by both methods,259,0.687,835.6,423.8
+self,accept,confirmed by both methods,15,1.0,1064.9,419.0
+self,accept,confirmed by both methods,2302,0.985,1598.7,454.7
+self,accept,confirmed by both methods,11,1.0,2764.9,418.2
+self,accept,confirmed by both methods,2,1.0,2742.0,418.5
+self,accept,confirmed by both methods,157,0.86,2796.4,425.7
+self,reject,not confirmed by background image,30,0.0,475.6,423.5
+self,accept,confirmed by both methods,160,0.894,3089.3,425.4
+self,accept,confirmed by both methods,454,1.0,1008.5,433.1
+self,reject,not confirmed by background image,25,0.0,466.5,425.1
+self,accept,confirmed by both methods,584,1.0,2411.8,439.6
+self,reject,not confirmed by background image,7,0.0,721.3,427.1
+self,accept,confirmed by both methods,318,0.701,1243.6,438.0
+self,reject,not confirmed by background image,81,0.136,551.7,432.1
+self,reject,not confirmed by background image,28,0.0,1199.2,431.4
+self,accept,confirmed by both methods,543,0.987,945.0,449.3
+self,accept,confirmed by both methods,87,1.0,2684.3,435.6
+self,accept,confirmed by both methods,274,0.639,670.8,439.0
+self,accept,confirmed by both methods,534,0.968,1292.4,444.4
+self,reject,not confirmed by background image,10,0.0,2377.0,432.5
+self,reject,not confirmed by background image,9,0.0,774.2,433.1
+self,reject,not confirmed by background image,2,0.0,1283.5,432.0
+self,accept,confirmed by both methods,190,0.553,626.7,438.2
+self,accept,confirmed by both methods,8,1.0,2643.2,435.2
+self,accept,confirmed by both methods,139,1.0,1128.2,442.5
+self,accept,confirmed by both methods,46,1.0,2717.9,438.0
+self,reject,not confirmed by background image,24,0.0,1210.0,437.7
+self,accept,confirmed by both methods,29,1.0,2598.8,438.2
+self,reject,not confirmed by background image,11,0.0,2739.9,437.4
+self,accept,confirmed by both methods,789,0.992,2768.7,470.4
+self,accept,confirmed by both methods,232,0.832,583.3,443.2
+self,reject,not confirmed by background image,16,0.0,2652.8,439.4
+self,reject,not confirmed by background image,4,0.0,913.5,439.5
+self,accept,confirmed by both methods,140,0.779,704.7,444.7
+self,accept,confirmed by both methods,544,0.923,807.0,452.8
+self,accept,confirmed by both methods,47,1.0,2537.4,442.4
+self,accept,confirmed by both methods,10,1.0,2563.5,440.6
+self,accept,confirmed by both methods,184,0.549,1095.4,448.5
+self,reject,not confirmed by background image,11,0.0,272.7,443.7
+self,reject,not confirmed by background image,21,0.0,1045.4,444.1
+self,reject,not confirmed by background image,7,0.0,2392.0,444.7
+self,accept,confirmed by both methods,43,1.0,1201.8,449.2
+self,accept,confirmed by both methods,86,0.977,2379.4,450.2
+self,accept,confirmed by both methods,160,0.631,2705.0,453.4
+self,reject,not confirmed by background image,6,0.0,412.0,446.5
+self,accept,confirmed by both methods,47,0.596,1054.1,449.4
+self,accept,confirmed by both methods,44,1.0,2644.8,448.1
+self,accept,confirmed by both methods,440,0.995,1231.5,464.0
+self,reject,not confirmed by background image,10,0.0,2662.5,448.0
+self,accept,confirmed by both methods,65,1.0,1621.6,452.4
+self,reject,not confirmed by background image,19,0.0,2522.6,452.4
+self,accept,confirmed by both methods,52,0.673,2671.5,453.4
+self,accept,confirmed by both methods,488,0.781,21.7,460.8
+self,reject,not confirmed by background image,16,0.0,425.6,452.4
+self,reject,not confirmed by background image,35,0.0,444.0,453.1
+self,accept,confirmed by both methods,55,1.0,2603.7,455.1
+self,reject,not confirmed by background image,14,0.0,1105.9,456.0
+self,reject,not confirmed by background image,26,0.0,522.0,458.0
+self,reject,not confirmed by background image,11,0.0,2721.8,457.2
+self,reject,not confirmed by background image,60,0.0,2389.3,460.5
+self,reject,not confirmed by background image,156,0.385,890.5,463.9
+self,accept,confirmed by both methods,27,1.0,2568.0,459.0
+self,reject,not confirmed by background image,24,0.208,2874.2,459.1
+self,accept,confirmed by both methods,244,1.0,2473.5,464.6
+self,accept,confirmed by both methods,172,1.0,2535.0,465.7
+self,reject,not confirmed by background image,12,0.0,2591.0,460.5
+self,reject,not confirmed by background image,36,0.0,2845.7,462.7
+self,reject,not confirmed by background image,37,0.0,292.1,463.4
+self,accept,confirmed by both methods,9,1.0,2631.7,462.1
+self,accept,confirmed by both methods,450,1.0,2694.5,479.8
+self,reject,not confirmed by background image,7,0.0,1026.0,464.3
+self,reject,not confirmed by background image,5,0.0,2827.4,464.2
+self,reject,not confirmed by background image,33,0.0,2581.8,467.5
+self,reject,not confirmed by background image,11,0.0,2648.9,466.6
+self,accept,confirmed by both methods,136,0.912,2896.9,471.1
+self,accept,confirmed by both methods,777,0.999,2344.0,479.0
+self,accept,confirmed by both methods,27,0.741,1586.1,470.4
+self,reject,not confirmed by background image,28,0.0,2866.7,470.9
+self,reject,not confirmed by background image,21,0.0,1019.0,471.3
+self,accept,confirmed by both methods,527,1.0,1072.0,481.6
+self,accept,confirmed by both methods,267,0.712,2499.1,480.5
+self,accept,confirmed by both methods,50,0.68,2641.3,473.0
+self,accept,confirmed by both methods,134,1.0,2835.2,475.2
+self,accept,confirmed by both methods,53,1.0,2449.7,474.6
+self,accept,confirmed by both methods,207,1.0,2563.0,481.1
+self,reject,not confirmed by background image,2,0.0,669.0,472.5
+self,reject,not confirmed by background image,19,0.0,675.4,473.6
+self,accept,confirmed by both methods,35,0.629,723.9,474.5
+self,accept,confirmed by both methods,301,0.977,874.2,482.1
+self,reject,not confirmed by background image,112,0.42,482.9,477.6
+self,accept,confirmed by both methods,228,0.5,568.4,480.9
+self,reject,not confirmed by background image,1,0.0,1273.0,474.0
+self,accept,confirmed by both methods,7,1.0,2401.0,475.9
+self,reject,not confirmed by background image,18,0.0,1144.9,477.7
+self,accept,confirmed by both methods,267,0.577,777.4,485.2
+self,reject,not confirmed by background image,17,0.0,1291.4,478.5
+self,accept,confirmed by both methods,45,0.556,2317.1,480.9
+self,accept,confirmed by both methods,53,0.566,3217.0,480.2
+self,accept,confirmed by both methods,301,0.664,1198.2,488.2
+self,accept,confirmed by both methods,425,0.986,2877.4,497.1
+self,accept,confirmed by both methods,513,0.618,650.4,490.8
+self,reject,not confirmed by background image,33,0.0,533.8,484.7
+self,reject,not confirmed by background image,18,0.0,1165.8,483.5
+self,reject,not confirmed by background image,17,0.0,2622.6,483.1
+self,reject,not confirmed by background image,4,0.0,606.5,483.5
+self,reject,not confirmed by background image,21,0.0,2450.0,486.0
+self,accept,confirmed by both methods,79,1.0,2636.9,487.7
+self,accept,confirmed by both methods,33,1.0,2427.6,487.2
+self,accept,confirmed by both methods,158,0.709,2300.5,493.9
+self,reject,not confirmed by background image,8,0.0,1117.5,487.5
+self,reject,not confirmed by background image,16,0.0,832.1,490.4
+self,reject,not confirmed by background image,5,0.0,938.2,490.2
+self,reject,not confirmed by background image,29,0.0,1139.8,491.8
+self,accept,confirmed by both methods,30,1.0,2441.7,491.6
+self,reject,not confirmed by background image,26,0.0,1284.1,492.0
+self,accept,confirmed by both methods,55,1.0,2841.4,493.0
+self,reject,not confirmed by background image,14,0.0,1127.2,492.6
+self,reject,not confirmed by background image,116,0.0,2674.1,496.2
+self,reject,not confirmed by background image,21,0.0,2314.9,493.3
+self,reject,not confirmed by background image,2,0.0,2577.5,492.0
+self,reject,not confirmed by background image,45,0.0,2724.7,495.6
+self,reject,not confirmed by background image,24,0.0,1229.9,495.3
+self,reject,not confirmed by background image,21,0.0,2601.1,494.4
+self,reject,not confirmed by background image,43,0.326,1312.8,496.5
+self,accept,confirmed by both methods,89,1.0,2404.9,498.8
+self,reject,not confirmed by background image,40,0.0,368.1,500.1
+self,accept,confirmed by both methods,42,1.0,2616.4,499.2
+self,accept,confirmed by both methods,166,1.0,925.5,505.3
+self,reject,not confirmed by background image,61,0.23,1021.4,501.8
+self,accept,confirmed by both methods,53,0.83,1240.1,500.9
+self,reject,not confirmed by background image,12,0.0,423.9,500.1
+self,reject,not confirmed by background image,6,0.0,966.7,500.0
+self,accept,confirmed by both methods,113,1.0,2315.6,506.9
+self,accept,confirmed by both methods,478,1.0,2467.0,519.0
+self,accept,confirmed by both methods,189,1.0,2591.7,509.3
+self,accept,confirmed by both methods,47,1.0,2641.4,502.2
+self,accept,confirmed by both methods,25,1.0,2390.3,504.9
+self,reject,not confirmed by background image,22,0.364,2942.8,502.9
+self,accept,confirmed by both methods,110,0.582,2499.8,513.8
+self,accept,confirmed by both methods,33,1.0,2519.2,506.1
+self,accept,confirmed by both methods,207,0.797,2423.6,515.2
+self,reject,not confirmed by background image,46,0.0,439.9,507.8
+self,accept,confirmed by both methods,239,0.946,1167.7,515.9
+self,accept,confirmed by both methods,108,0.963,1197.7,511.2
+self,accept,confirmed by both methods,300,1.0,2715.1,511.4
+self,accept,confirmed by both methods,160,0.512,869.1,513.4
+self,reject,not confirmed by background image,27,0.0,2952.0,508.3
+self,accept,confirmed by both methods,392,1.0,2667.3,515.5
+self,reject,not confirmed by background image,4,0.0,1141.5,508.5
+self,accept,confirmed by both methods,30,1.0,2381.7,510.3
+self,reject,not confirmed by background image,28,0.0,2533.4,510.2
+self,accept,confirmed by both methods,14,0.5,2821.5,509.3
+self,accept,confirmed by both methods,75,0.987,960.1,513.5
+self,reject,not confirmed by background image,98,0.347,2371.4,516.4
+self,reject,not confirmed by background image,238,0.16,552.8,523.0
+self,reject,not confirmed by background image,191,0.45,818.6,519.8
+self,accept,confirmed by both methods,103,0.951,1136.3,516.7
+self,reject,not confirmed by background image,28,0.0,2634.5,513.9
+self,reject,not confirmed by background image,15,0.0,718.3,516.5
+self,accept,confirmed by both methods,110,0.982,1008.4,517.7
+self,reject,not confirmed by background image,37,0.0,2929.4,514.5
+self,accept,confirmed by both methods,525,0.606,753.0,533.0
+self,accept,confirmed by both methods,761,0.963,1261.1,538.5
+self,reject,not confirmed by background image,3,0.0,997.0,516.0
+self,reject,not confirmed by background image,14,0.0,2385.5,517.3
+self,reject,not confirmed by background image,13,0.0,2807.0,517.0
+self,reject,not confirmed by background image,1,0.0,2840.0,516.0
+self,accept,confirmed by both methods,44,0.682,2833.6,519.0
+self,reject,not confirmed by background image,2,0.0,2813.5,518.0
+self,accept,confirmed by both methods,204,1.0,2874.9,524.0
+self,accept,confirmed by both methods,85,0.953,2976.1,522.5
+self,reject,not confirmed by background image,2,0.0,532.0,519.5
+self,reject,not confirmed by background image,15,0.0,2335.3,521.3
+self,accept,confirmed by both methods,65,1.0,2546.2,523.3
+self,accept,confirmed by both methods,227,1.0,2630.1,528.1
+self,reject,not confirmed by background image,8,0.0,2948.8,520.1
+self,accept,confirmed by both methods,2,1.0,1037.0,520.5
+self,accept,confirmed by both methods,5,1.0,1040.2,520.6
+self,accept,confirmed by both methods,10,1.0,2583.0,520.5
+self,reject,not confirmed by background image,3,0.0,599.3,521.7
+self,reject,not confirmed by background image,20,0.0,3078.8,522.6
+self,reject,not confirmed by background image,9,0.0,3103.9,522.9
+self,accept,confirmed by both methods,198,0.965,2934.2,530.6
+self,accept,confirmed by both methods,270,1.0,2513.5,531.9
+self,accept,confirmed by both methods,363,1.0,2823.8,533.5
+self,accept,confirmed by both methods,99,0.879,2326.2,530.6
+self,reject,not confirmed by background image,1,0.0,2342.0,525.0
+self,accept,confirmed by both methods,57,1.0,2435.7,526.9
+self,reject,not confirmed by background image,319,0.461,624.5,534.4
+self,reject,not confirmed by background image,33,0.0,904.8,528.4
+self,accept,confirmed by both methods,197,0.619,946.1,532.9
+self,accept,confirmed by both methods,22,1.0,2607.4,529.2
+self,reject,not confirmed by background image,36,0.0,497.6,531.0
+self,accept,confirmed by both methods,594,1.0,2398.9,544.0
+self,accept,confirmed by both methods,356,1.0,1097.7,539.1
+self,accept,confirmed by both methods,373,0.89,3093.8,540.7
+self,accept,confirmed by both methods,28,1.0,974.3,533.1
+self,accept,confirmed by both methods,58,1.0,2347.2,534.7
+self,accept,confirmed by both methods,365,1.0,2963.3,541.9
+self,reject,not confirmed by background image,9,0.0,2783.8,533.4
+self,reject,not confirmed by background image,24,0.0,999.8,535.5
+self,accept,confirmed by both methods,39,0.513,1211.4,536.3
+self,reject,not confirmed by background image,9,0.0,2359.0,534.0
+self,accept,confirmed by both methods,7,1.0,2567.3,535.6
+self,accept,confirmed by both methods,64,0.656,867.4,542.4
+self,accept,confirmed by both methods,160,1.0,2776.1,544.3
+self,accept,confirmed by both methods,4,1.0,1078.0,539.5
+self,accept,confirmed by both methods,791,1.0,2298.6,561.8
+self,accept,confirmed by both methods,9,1.0,2360.9,542.3
+self,reject,not confirmed by background image,46,0.0,1201.9,544.5
+self,reject,not confirmed by background image,17,0.0,2499.4,547.2
+self,accept,confirmed by both methods,296,0.74,2588.3,556.3
+self,reject,not confirmed by background image,12,0.0,2601.5,546.5
+self,accept,confirmed by both methods,3,1.0,995.0,546.0
+self,accept,confirmed by both methods,50,0.88,897.4,553.5
+self,accept,confirmed by both methods,394,0.863,833.7,560.4
+self,accept,confirmed by both methods,2,1.0,2451.5,548.0
+self,reject,not confirmed by background image,24,0.0,3148.2,549.5
+self,reject,not confirmed by background image,4,0.0,1057.5,549.5
+self,reject,not confirmed by background image,11,0.0,2538.8,550.5
+self,accept,confirmed by both methods,4,1.0,2683.5,550.5
+self,accept,confirmed by both methods,148,1.0,2730.5,555.3
+self,reject,not confirmed by background image,3,0.0,2440.7,551.3
+self,reject,not confirmed by background image,13,0.0,2523.6,552.5
+self,accept,confirmed by both methods,135,0.711,2628.5,558.2
+self,reject,not confirmed by background image,3,0.0,2846.0,551.0
+self,accept,confirmed by both methods,93,0.731,1020.0,556.6
+self,reject,not confirmed by background image,32,0.0,1053.4,555.4
+self,reject,not confirmed by background image,123,0.423,2667.3,560.2
+self,accept,confirmed by both methods,309,1.0,1200.0,563.5
+self,accept,confirmed by both methods,113,0.867,2704.8,558.5
+self,reject,not confirmed by background image,4,0.0,2456.0,555.8
+self,reject,not confirmed by background image,21,0.0,2517.6,556.4
+self,reject,not confirmed by background image,34,0.0,2547.8,557.8
+self,accept,confirmed by both methods,89,1.0,2837.0,558.9
+self,accept,confirmed by both methods,232,0.862,3138.8,562.8
+self,accept,confirmed by both methods,144,1.0,2488.2,563.4
+self,accept,confirmed by both methods,9,0.667,2807.2,558.6
+self,accept,confirmed by both methods,435,0.977,930.5,570.1
+self,reject,not confirmed by background image,22,0.0,993.6,560.8
+self,accept,confirmed by both methods,31,1.0,2356.6,561.9
+self,reject,not confirmed by background image,27,0.0,1140.5,562.1
+self,accept,confirmed by both methods,99,1.0,2472.3,566.0
+self,accept,confirmed by both methods,129,1.0,2512.3,567.1
+self,reject,not confirmed by background image,63,0.0,696.0,566.1
+self,reject,not confirmed by background image,1,0.0,904.0,561.0
+self,accept,confirmed by both methods,128,0.633,1170.1,567.3
+self,reject,not confirmed by background image,110,0.364,2764.9,566.5
+self,accept,confirmed by both methods,267,0.592,423.1,571.2
+self,reject,not confirmed by background image,17,0.0,1269.2,565.9
+self,accept,confirmed by both methods,146,1.0,2456.7,570.3
+self,reject,not confirmed by background image,52,0.0,2795.9,567.4
+self,reject,not confirmed by background image,13,0.0,2421.9,566.6
+self,reject,not confirmed by background image,12,0.0,2348.2,567.7
+self,accept,confirmed by both methods,24,1.0,2383.5,567.1
+self,accept,confirmed by both methods,18,1.0,2540.6,568.1
+self,reject,not confirmed by background image,28,0.0,2713.5,568.6
+self,accept,confirmed by both methods,120,1.0,2624.4,575.2
+self,accept,confirmed by both methods,136,0.897,2834.5,573.5
+self,accept,confirmed by both methods,110,0.991,2948.7,572.1
+self,accept,confirmed by both methods,118,1.0,984.3,575.3
+self,accept,confirmed by both methods,72,0.972,1133.0,575.2
+self,accept,confirmed by both methods,693,1.0,2689.8,589.7
+self,reject,not confirmed by background image,21,0.0,2398.8,575.5
+self,accept,confirmed by both methods,691,0.993,1048.0,595.2
+self,accept,confirmed by both methods,268,1.0,2385.1,586.7
+self,accept,confirmed by both methods,79,1.0,2357.3,580.4
+self,accept,confirmed by both methods,36,1.0,2436.5,579.0
+self,accept,confirmed by both methods,592,1.0,2578.1,597.6
+self,reject,not confirmed by background image,13,0.0,1294.0,579.2
+self,reject,not confirmed by background image,14,0.0,2990.5,578.4
+self,reject,not confirmed by background image,53,0.0,3255.7,582.9
+self,accept,confirmed by both methods,115,0.861,682.8,583.3
+self,accept,confirmed by both methods,2,1.0,2284.5,579.0
+self,reject,not confirmed by background image,178,0.281,2503.1,588.7
+self,accept,confirmed by both methods,487,1.0,2751.2,592.2
+self,reject,not confirmed by background image,73,0.438,577.6,584.9
+self,accept,confirmed by both methods,697,0.994,1264.3,606.4
+self,accept,confirmed by both methods,5,1.0,2266.8,581.6
+self,accept,confirmed by both methods,506,1.0,2814.6,595.7
+self,accept,confirmed by both methods,50,0.62,2999.4,584.8
+self,reject,not confirmed by background image,72,0.0,739.5,587.9
+self,accept,confirmed by both methods,288,0.955,1168.7,591.8
+self,accept,confirmed by both methods,22,1.0,2528.0,585.0
+self,accept,confirmed by both methods,8,1.0,2407.5,585.0
+self,accept,confirmed by both methods,12,1.0,2275.1,585.8
+self,accept,confirmed by both methods,93,1.0,2337.1,589.5
+self,reject,not confirmed by background image,3,0.0,2436.0,585.0
+self,accept,confirmed by both methods,49,1.0,2424.3,589.1
+self,reject,not confirmed by background image,24,0.0,2978.2,588.2
+self,reject,not confirmed by background image,18,0.0,2264.4,588.4
+self,reject,not confirmed by background image,22,0.0,2445.2,590.1
+self,reject,not confirmed by background image,2,0.0,2256.0,588.5
+self,accept,confirmed by both methods,307,0.645,659.9,598.1
+self,reject,not confirmed by background image,40,0.125,2456.9,592.0
+self,reject,not confirmed by background image,30,0.0,2640.8,591.2
+self,reject,not confirmed by background image,23,0.174,2901.7,590.6
+self,reject,not confirmed by background image,8,0.0,2624.9,590.9
+self,accept,confirmed by both methods,288,0.983,2988.1,601.3
+self,accept,confirmed by both methods,272,1.0,2290.1,598.2
+self,accept,confirmed by both methods,241,0.606,915.9,602.9
+self,reject,not confirmed by background image,95,0.389,527.6,601.7
+self,reject,not confirmed by background image,10,0.0,845.9,599.4
+self,reject,not confirmed by background image,43,0.0,2438.3,601.6
+self,reject,not confirmed by background image,45,0.267,853.4,600.9
+self,reject,not confirmed by background image,12,0.0,984.3,599.5
+self,accept,confirmed by both methods,23,1.0,2637.8,601.3
+self,accept,confirmed by both methods,112,0.75,2916.9,602.3
+self,reject,not confirmed by background image,23,0.0,607.0,601.1
+self,reject,not confirmed by background image,49,0.0,2369.7,605.6
+self,reject,not confirmed by background image,58,0.362,2885.9,603.9
+self,reject,not confirmed by background image,13,0.0,3100.8,602.5
+self,reject,not confirmed by background image,171,0.474,805.5,611.1
+self,reject,not confirmed by background image,3,0.0,976.3,604.7
+self,reject,not confirmed by background image,40,0.2,2347.1,608.1
+self,reject,not confirmed by background image,26,0.0,2516.6,607.9
+self,reject,not confirmed by background image,11,0.0,1090.8,607.2
+self,reject,not confirmed by background image,42,0.119,2324.8,609.1
+self,accept,confirmed by both methods,259,0.71,1146.6,616.6
+self,reject,not confirmed by background image,6,0.0,1866.0,607.5
+self,reject,not confirmed by background image,32,0.438,2943.0,610.3
+self,reject,not confirmed by background image,8,0.0,702.5,609.5
+self,accept,confirmed by both methods,16,1.0,2757.9,609.2
+self,reject,not confirmed by background image,23,0.0,3111.0,609.0
+self,accept,confirmed by both methods,548,1.0,2476.3,617.6
+self,accept,confirmed by both methods,31,0.645,1102.5,612.4
+self,accept,confirmed by both methods,68,0.941,2314.4,615.4
+self,accept,confirmed by both methods,3,1.0,2390.0,612.0
+self,accept,confirmed by both methods,16,1.0,2620.5,612.9
+self,accept,confirmed by both methods,495,0.996,2902.5,626.2
+self,reject,not confirmed by background image,7,0.0,3026.3,612.6
+self,reject,not confirmed by background image,10,0.0,1077.3,614.3
+self,reject,not confirmed by background image,10,0.0,2421.0,615.2
+self,accept,confirmed by both methods,226,0.938,3101.9,621.2
+self,accept,confirmed by both methods,60,0.933,968.2,619.8
+self,reject,not confirmed by background image,17,0.0,2550.6,616.9
+self,reject,not confirmed by background image,5,0.0,2591.0,616.0
+self,reject,not confirmed by background image,27,0.0,3034.2,617.5
+self,accept,confirmed by both methods,152,1.0,2352.1,622.8
+self,reject,not confirmed by background image,29,0.0,1008.4,620.2
+self,reject,not confirmed by background image,56,0.0,2538.4,621.1
+self,reject,not confirmed by background image,27,0.0,1241.3,622.4
+self,reject,not confirmed by background image,19,0.0,1179.9,623.0
+self,accept,confirmed by both methods,95,0.789,2408.8,626.0
+self,reject,not confirmed by background image,18,0.111,852.0,626.5
+self,accept,confirmed by both methods,731,1.0,2297.5,644.4
+self,accept,confirmed by both methods,287,1.0,2534.1,635.8
+self,accept,confirmed by both methods,341,1.0,2571.5,632.0
+self,accept,confirmed by both methods,82,0.695,2644.8,626.3
+self,accept,confirmed by both methods,215,0.967,3025.1,630.2
+self,accept,confirmed by both methods,30,1.0,2427.6,626.8
+self,reject,not confirmed by background image,20,0.0,2620.3,625.9
+self,accept,confirmed by both methods,47,0.809,1189.7,627.7
+self,accept,confirmed by both methods,41,0.512,738.4,629.1
+self,reject,not confirmed by background image,12,0.0,826.7,627.7
+self,accept,confirmed by both methods,415,0.986,887.4,638.8
+self,reject,not confirmed by background image,16,0.0,2373.5,628.7
+self,accept,confirmed by both methods,234,0.859,791.6,637.2
+self,accept,confirmed by both methods,623,0.978,1125.2,642.7
+self,reject,not confirmed by background image,39,0.0,518.3,635.7
+self,reject,not confirmed by background image,109,0.312,2366.7,636.8
+self,accept,confirmed by both methods,236,1.0,2634.7,640.1
+self,reject,not confirmed by background image,3,0.0,649.3,633.3
+self,accept,confirmed by both methods,134,0.724,752.0,642.0
+self,reject,not confirmed by background image,35,0.0,1239.8,637.3
+self,accept,confirmed by both methods,45,1.0,2459.8,636.5
+self,accept,confirmed by both methods,48,1.0,2676.6,636.4
+self,reject,not confirmed by background image,287,0.47,629.2,644.4
+self,accept,confirmed by both methods,33,0.758,943.0,637.1
+self,accept,confirmed by both methods,94,1.0,1807.7,640.3
+self,reject,not confirmed by background image,22,0.0,814.6,638.7
+self,accept,confirmed by both methods,2,1.0,2509.0,636.5
+self,reject,not confirmed by background image,9,0.0,606.1,639.0
+self,reject,not confirmed by background image,23,0.0,1274.6,639.5
+self,reject,not confirmed by background image,16,0.0,2713.4,638.6
+self,reject,not confirmed by background image,38,0.368,1072.2,640.4
+self,accept,confirmed by both methods,244,1.0,1186.5,653.2
+self,reject,not confirmed by background image,7,0.0,2970.7,638.6
+self,reject,not confirmed by background image,6,0.0,1256.0,639.5
+self,reject,not confirmed by background image,99,0.162,996.1,645.6
+self,reject,not confirmed by background image,22,0.0,2432.6,642.8
+self,reject,not confirmed by background image,15,0.0,2419.7,641.9
+self,accept,confirmed by both methods,43,1.0,2688.9,644.2
+self,accept,confirmed by both methods,131,1.0,2704.9,648.5
+self,reject,not confirmed by background image,39,0.0,2488.3,646.6
+self,reject,not confirmed by background image,31,0.161,2523.1,645.1
+self,accept,confirmed by both methods,166,0.988,2961.4,648.4
+self,accept,confirmed by both methods,672,1.0,2376.9,668.1
+self,reject,not confirmed by background image,2,0.0,1252.5,646.0
+self,reject,not confirmed by background image,67,0.0,1265.7,652.4
+self,accept,confirmed by both methods,78,1.0,1747.5,650.6
+self,accept,confirmed by both methods,72,1.0,2512.5,650.7
+self,accept,confirmed by both methods,19,1.0,2752.3,648.0
+self,reject,not confirmed by background image,32,0.25,1034.0,649.6
+self,accept,confirmed by both methods,6,1.0,2763.5,648.0
+self,reject,not confirmed by background image,11,0.0,962.2,649.2
+self,accept,confirmed by both methods,133,1.0,2413.6,654.6
+self,accept,confirmed by both methods,580,1.0,2452.9,667.3
+self,accept,confirmed by both methods,67,0.806,2476.1,651.3
+self,reject,not confirmed by background image,27,0.0,1273.1,652.6
+self,accept,confirmed by both methods,143,0.734,2774.6,657.8
+self,accept,confirmed by both methods,141,1.0,2614.7,656.7
+self,accept,confirmed by both methods,28,1.0,2668.2,652.5
+self,accept,confirmed by both methods,23,0.522,2817.8,655.6
+self,accept,confirmed by both methods,15,0.933,2830.3,658.0
+self,accept,confirmed by both methods,77,1.0,1061.1,662.2
+self,reject,not confirmed by background image,19,0.421,1800.6,660.1
+self,reject,not confirmed by background image,29,0.172,2743.6,660.1
+self,reject,not confirmed by background image,52,0.0,317.2,662.4
+self,accept,confirmed by both methods,232,0.737,2695.2,668.0
+self,reject,not confirmed by background image,87,0.471,3195.8,666.9
+self,accept,confirmed by both methods,116,0.871,2838.1,665.9
+self,reject,not confirmed by background image,14,0.0,457.6,666.2
+self,reject,not confirmed by background image,34,0.0,2806.9,665.9
+self,reject,not confirmed by background image,18,0.0,557.2,666.7
+self,reject,not confirmed by background image,2,0.0,1716.0,665.5
+self,accept,confirmed by both methods,26,1.0,2539.0,666.4
+self,accept,confirmed by both methods,43,0.977,1711.0,669.1
+self,reject,not confirmed by background image,17,0.0,2655.6,667.9
+self,accept,confirmed by both methods,28,1.0,982.3,669.6
+self,reject,not confirmed by background image,10,0.0,1741.7,670.7
+self,accept,confirmed by both methods,3,1.0,2510.3,669.7
+self,reject,not confirmed by background image,8,0.0,456.5,672.0
+self,reject,not confirmed by background image,26,0.0,885.0,673.1
+self,reject,not confirmed by background image,18,0.0,2265.3,672.2
+self,accept,confirmed by both methods,363,1.0,2299.0,676.6
+self,accept,confirmed by both methods,300,0.657,510.0,681.4
+self,accept,confirmed by both methods,53,0.679,1054.0,675.4
+self,reject,not confirmed by background image,153,0.373,1119.5,681.0
+self,reject,not confirmed by background image,39,0.256,2496.9,674.9
+self,accept,confirmed by both methods,586,1.0,2606.0,693.4
+self,reject,not confirmed by background image,19,0.263,1696.6,675.1
+self,accept,confirmed by both methods,544,1.0,2757.1,687.1
+self,reject,not confirmed by background image,175,0.491,716.7,680.3
+self,reject,not confirmed by background image,11,0.0,2259.5,675.2
+self,accept,confirmed by both methods,490,1.0,2821.6,685.5
+self,reject,not confirmed by background image,36,0.0,2544.6,678.0
+self,reject,not confirmed by background image,16,0.0,768.7,677.9
+self,reject,not confirmed by background image,8,0.0,852.9,677.1
+self,reject,not confirmed by background image,75,0.387,2622.7,681.7
+self,accept,confirmed by both methods,127,0.756,2339.3,684.0
+self,accept,confirmed by both methods,6,1.0,2559.5,677.7
+self,accept,confirmed by both methods,148,0.743,2536.4,685.5
+self,reject,not confirmed by background image,10,0.0,2932.5,678.4
+self,reject,not confirmed by background image,26,0.0,1193.8,681.2
+self,reject,not confirmed by background image,20,0.0,2507.3,681.1
+self,reject,not confirmed by background image,9,0.0,2944.3,679.7
+self,reject,not confirmed by background image,14,0.0,3056.5,681.0
+self,accept,confirmed by both methods,13,0.846,997.1,682.5
+self,reject,not confirmed by background image,5,0.0,1174.8,681.4
+self,accept,confirmed by both methods,41,0.951,869.8,685.1
+self,accept,confirmed by both methods,665,1.0,2673.9,698.9
+self,accept,confirmed by both methods,88,0.932,925.7,686.6
+self,reject,not confirmed by background image,9,0.0,1143.4,684.3
+self,reject,not confirmed by background image,8,0.0,791.1,685.1
+self,accept,confirmed by both methods,18,1.0,1787.3,685.9
+self,accept,confirmed by both methods,54,0.593,798.0,689.0
+self,accept,confirmed by both methods,130,0.846,3067.6,692.1
+self,reject,not confirmed by background image,9,0.0,2575.0,688.0
+self,reject,not confirmed by background image,14,0.0,2921.0,688.1
+self,accept,confirmed by both methods,144,0.632,2958.7,694.6
+self,reject,not confirmed by background image,37,0.378,1151.8,691.5
+self,reject,not confirmed by background image,44,0.227,665.6,693.0
+self,reject,not confirmed by background image,8,0.0,753.2,691.4
+self,accept,confirmed by both methods,163,1.0,950.2,695.0
+self,accept,confirmed by both methods,6,0.5,1086.5,691.0
+self,reject,not confirmed by background image,10,0.0,2397.7,691.2
+self,reject,not confirmed by background image,13,0.0,3048.6,691.4
+self,reject,not confirmed by background image,184,0.495,848.7,699.7
+self,accept,confirmed by both methods,2,1.0,2437.5,691.0
+self,accept,confirmed by both methods,50,0.58,2453.3,696.8
+self,accept,confirmed by both methods,214,1.0,2566.1,701.0
+self,accept,confirmed by both methods,89,0.674,3108.8,696.1
+self,accept,confirmed by both methods,409,0.998,1111.2,705.0
+self,reject,not confirmed by background image,15,0.0,1175.8,696.2
+self,accept,confirmed by both methods,442,1.0,2328.0,714.0
+self,accept,confirmed by both methods,459,0.972,2938.7,712.8
+self,reject,not confirmed by background image,11,0.0,1197.9,697.5
+self,accept,confirmed by both methods,61,1.0,2386.7,700.0
+self,reject,not confirmed by background image,25,0.0,427.9,700.9
+self,accept,confirmed by both methods,7,1.0,2411.0,699.0
+self,accept,confirmed by both methods,29,0.655,3016.6,700.1
+self,accept,confirmed by both methods,2,1.0,2582.0,699.5
+self,accept,confirmed by both methods,37,0.946,2828.2,702.2
+self,accept,confirmed by both methods,311,0.675,3056.7,709.5
+self,reject,not confirmed by background image,43,0.0,2442.1,704.5
+self,reject,not confirmed by background image,6,0.0,570.0,702.5
+self,reject,not confirmed by background image,34,0.0,1729.6,704.2
+self,reject,not confirmed by background image,54,0.352,998.4,707.2
+self,accept,confirmed by both methods,37,0.514,1719.1,705.5
+self,reject,not confirmed by background image,6,0.0,2416.0,703.5
+self,accept,confirmed by both methods,100,0.81,2495.9,709.5
+self,accept,confirmed by both methods,224,1.0,2519.5,715.0
+self,reject,not confirmed by background image,17,0.0,578.2,705.8
+self,accept,confirmed by both methods,616,0.992,1163.7,726.7
+self,reject,not confirmed by background image,18,0.0,2447.9,707.9
+self,accept,confirmed by both methods,12,0.917,975.8,708.6
+self,accept,confirmed by both methods,483,1.0,2431.0,727.8
+self,accept,confirmed by both methods,4,1.0,878.0,708.2
+self,reject,not confirmed by background image,88,0.386,1081.0,714.7
+self,accept,confirmed by both methods,17,0.765,907.7,714.2
+self,reject,not confirmed by background image,118,0.161,484.7,714.6
+self,reject,not confirmed by background image,35,0.0,2487.9,717.5
+self,reject,not confirmed by background image,12,0.0,921.0,716.5
+self,reject,not confirmed by background image,19,0.0,618.6,717.3
+self,reject,not confirmed by background image,17,0.0,956.9,717.6
+self,reject,not confirmed by background image,18,0.0,2582.7,717.6
+self,reject,not confirmed by background image,10,0.0,667.9,718.2
+self,reject,not confirmed by background image,52,0.0,2559.2,722.6
+self,accept,confirmed by both methods,115,0.557,707.0,724.5
+self,accept,confirmed by both methods,19,0.579,2851.4,720.6
+self,accept,confirmed by both methods,164,0.665,683.2,725.1
+self,reject,not confirmed by background image,53,0.226,2616.7,723.4
+self,accept,confirmed by both methods,21,1.0,2759.4,721.1
+self,accept,confirmed by both methods,13,0.692,2837.7,723.0
+self,accept,confirmed by both methods,347,0.89,818.9,733.1
+self,accept,confirmed by both methods,48,1.0,2497.0,729.8
+self,accept,confirmed by both methods,70,0.7,2550.4,728.7
+self,reject,not confirmed by background image,5,0.0,2712.2,724.6
+self,accept,confirmed by both methods,8,0.875,2792.5,724.5
+self,accept,confirmed by both methods,29,0.966,888.6,727.3
+self,reject,not confirmed by background image,38,0.368,2769.1,728.3
+self,accept,confirmed by both methods,1,1.0,2396.0,726.0
+self,accept,confirmed by both methods,114,0.851,2863.5,731.1
+self,reject,not confirmed by background image,4,0.0,248.0,727.2
+self,reject,not confirmed by background image,30,0.0,2390.2,729.2
+self,accept,confirmed by both methods,344,1.0,2472.8,741.7
+self,reject,not confirmed by background image,3,0.0,2744.3,727.7
+self,reject,not confirmed by background image,24,0.0,2800.9,728.7
+self,reject,not confirmed by background image,1,0.0,884.0,728.0
+self,accept,confirmed by both methods,65,0.954,998.9,733.6
+self,accept,confirmed by both methods,41,1.0,2362.0,731.3
+self,reject,not confirmed by background image,9,0.0,2751.6,729.7
+self,accept,confirmed by both methods,4,1.0,898.5,730.5
+self,accept,confirmed by both methods,43,0.93,919.8,733.3
+self,accept,confirmed by both methods,68,1.0,2704.9,732.9
+self,accept,confirmed by both methods,85,0.976,945.6,737.2
+self,accept,confirmed by both methods,116,1.0,2343.4,737.6
+self,accept,confirmed by both methods,172,1.0,2602.6,738.6
+self,reject,not confirmed by background image,48,0.0,608.9,737.1
+self,reject,not confirmed by background image,18,0.0,1021.2,735.7
+self,accept,confirmed by both methods,243,1.0,2541.6,743.6
+self,accept,confirmed by both methods,322,1.0,2400.8,747.0
+self,accept,confirmed by both methods,359,1.0,2760.2,745.1
+self,accept,confirmed by both methods,137,1.0,2792.6,740.5
+self,accept,confirmed by both methods,266,0.605,1076.8,744.6
+self,reject,not confirmed by background image,35,0.486,1031.6,741.9
+self,accept,confirmed by both methods,21,1.0,2296.0,741.4
+self,accept,confirmed by both methods,100,0.82,2374.6,744.7
+self,accept,confirmed by both methods,15,1.0,2633.3,741.1
+self,accept,confirmed by both methods,537,1.0,2844.6,752.1
+self,reject,not confirmed by background image,31,0.258,2324.4,745.9
+self,accept,confirmed by both methods,110,0.709,2645.6,748.6
+self,reject,not confirmed by background image,2,0.0,966.5,744.0
+self,reject,not confirmed by background image,53,0.453,2592.0,750.8
+self,accept,confirmed by both methods,29,1.0,2681.3,748.9
+self,accept,confirmed by both methods,1,1.0,2576.0,749.0
+self,reject,not confirmed by background image,3,0.0,2436.3,750.3
+self,accept,confirmed by both methods,48,1.0,2427.0,755.3
+self,accept,confirmed by both methods,285,1.0,2373.1,771.9
+self,accept,confirmed by both methods,105,1.0,2508.1,756.9
+self,accept,confirmed by both methods,601,0.99,1052.1,769.8
+self,reject,not confirmed by background image,8,0.0,2618.9,755.9
+self,accept,confirmed by both methods,57,1.0,2588.7,760.1
+self,accept,confirmed by both methods,192,0.823,2711.3,764.4
+self,reject,not confirmed by background image,7,0.0,84.0,759.3
+self,reject,not confirmed by background image,3,0.0,1164.7,758.7
+self,reject,not confirmed by background image,2,0.0,1108.5,759.0
+self,accept,confirmed by both methods,504,1.0,2629.2,772.1
+self,reject,not confirmed by background image,4,0.0,2994.5,759.0
+self,reject,not confirmed by background image,99,0.0,710.0,767.6
+self,reject,not confirmed by background image,24,0.0,2671.7,763.1
+self,accept,confirmed by both methods,42,0.524,1116.8,764.7
+self,reject,not confirmed by background image,9,0.0,2576.0,763.0
+self,reject,not confirmed by background image,15,0.0,548.1,765.5
+self,reject,not confirmed by background image,1,0.0,859.0,764.0
+self,accept,confirmed by both methods,6,1.0,878.0,764.5
+self,reject,not confirmed by background image,26,0.0,2467.4,766.2
+self,accept,confirmed by both methods,47,1.0,896.6,768.2
+self,accept,confirmed by both methods,6,1.0,2549.5,765.5
+self,accept,confirmed by both methods,175,0.966,2994.9,774.1
+self,accept,confirmed by both methods,6,1.0,913.0,769.5
+self,accept,confirmed by both methods,36,1.0,2564.5,771.7
+self,reject,not confirmed by background image,5,0.0,671.2,770.6
+self,reject,not confirmed by background image,6,0.0,2916.5,770.7
+self,accept,confirmed by both methods,71,1.0,2458.7,774.5
+self,accept,confirmed by both methods,674,1.0,2688.7,790.4
+self,reject,not confirmed by background image,25,0.0,2793.0,774.4
+self,reject,not confirmed by background image,306,0.288,667.3,785.1
+self,reject,not confirmed by background image,19,0.0,740.8,774.8
+self,reject,not confirmed by background image,3,0.0,766.7,774.7
+self,reject,not confirmed by background image,68,0.0,813.9,778.7
+self,reject,not confirmed by background image,24,0.0,1180.8,775.5
+self,reject,not confirmed by background image,59,0.441,2587.2,778.4
+self,reject,not confirmed by background image,4,0.0,2927.0,775.5
+self,reject,not confirmed by background image,9,0.0,959.0,777.0
+self,reject,not confirmed by background image,4,0.0,794.5,777.5
+self,accept,confirmed by both methods,10,1.0,2523.3,778.3
+self,accept,confirmed by both methods,26,1.0,2496.3,779.7
+self,accept,confirmed by both methods,153,1.0,2919.1,784.6
+self,accept,confirmed by both methods,7,1.0,2402.3,780.4
+self,accept,confirmed by both methods,217,1.0,2783.3,787.1
+self,reject,not confirmed by background image,74,0.338,543.1,785.8
+self,reject,not confirmed by background image,2,0.0,2417.0,782.5
+self,accept,confirmed by both methods,452,0.998,1124.5,800.5
+self,reject,not confirmed by background image,56,0.304,2550.9,787.7
+self,accept,confirmed by both methods,103,1.0,2580.3,788.3
+self,accept,confirmed by both methods,19,1.0,974.4,786.4
+self,reject,not confirmed by background image,22,0.0,2477.9,788.0
+self,accept,confirmed by both methods,82,0.841,699.6,789.6
+self,accept,confirmed by both methods,129,0.868,2382.8,793.4
+self,accept,confirmed by both methods,2,1.0,851.5,788.0
+self,accept,confirmed by both methods,108,0.898,2540.7,793.1
+self,accept,confirmed by both methods,106,0.953,842.0,793.6
+self,reject,not confirmed by background image,5,0.0,2409.6,789.2
+self,reject,not confirmed by background image,82,0.0,624.1,793.6
+self,accept,confirmed by both methods,48,1.0,879.9,792.8
+self,reject,not confirmed by background image,28,0.0,2487.3,792.5
+self,reject,not confirmed by background image,14,0.0,2369.7,792.7
+self,accept,confirmed by both methods,319,1.0,2394.9,807.7
+self,reject,not confirmed by background image,33,0.0,907.8,797.5
+self,accept,confirmed by both methods,33,1.0,2431.0,798.0
+self,accept,confirmed by both methods,25,1.0,2574.6,796.9
+self,reject,not confirmed by background image,28,0.0,482.1,798.9
+self,accept,confirmed by both methods,64,0.953,2827.8,799.3
+self,accept,confirmed by both methods,89,0.876,2366.3,803.1
+self,accept,confirmed by both methods,1,1.0,2480.0,798.0
+self,reject,not confirmed by background image,95,0.105,412.8,805.6
+self,reject,not confirmed by background image,50,0.0,522.0,804.2
+self,reject,not confirmed by background image,8,0.0,2652.1,801.1
+self,reject,not confirmed by background image,2,0.0,211.5,801.0
+self,accept,confirmed by both methods,199,0.688,1057.6,809.2
+self,reject,not confirmed by background image,207,0.203,654.5,810.2
+self,accept,confirmed by both methods,290,0.8,2454.6,813.2
+self,accept,confirmed by both methods,1,1.0,2604.0,803.0
+self,accept,confirmed by both methods,117,0.94,950.1,810.9
+self,accept,confirmed by both methods,22,1.0,2753.5,805.6
+self,accept,confirmed by both methods,233,0.923,801.4,814.5
+self,accept,confirmed by both methods,48,0.542,2848.5,809.7
+self,accept,confirmed by both methods,22,0.5,3015.5,807.1
+self,accept,confirmed by both methods,2,1.0,2484.0,807.5
+self,accept,confirmed by both methods,78,1.0,2644.1,810.5
+self,reject,not confirmed by background image,3,0.0,2579.7,808.3
+self,accept,confirmed by both methods,90,0.856,2766.5,812.8
+self,reject,not confirmed by background image,40,0.0,2812.3,810.7
+self,accept,confirmed by both methods,105,0.876,755.3,814.0
+self,accept,confirmed by both methods,720,1.0,2516.3,827.0
+self,reject,not confirmed by background image,9,0.0,2835.0,810.0
+self,accept,confirmed by both methods,3,1.0,2415.7,810.7
+self,accept,confirmed by both methods,96,0.698,2589.8,817.7
+self,accept,confirmed by both methods,186,0.839,2626.6,817.0
+self,accept,confirmed by both methods,133,0.812,2379.2,820.4
+self,reject,not confirmed by background image,28,0.0,2745.5,813.5
+self,reject,not confirmed by background image,1,0.0,3024.0,813.0
+self,reject,not confirmed by background image,27,0.0,149.7,817.6
+self,accept,confirmed by both methods,373,0.651,127.2,827.0
+self,reject,not confirmed by background image,6,0.0,2582.0,817.5
+self,accept,confirmed by both methods,198,0.944,3014.8,823.3
+self,accept,confirmed by both methods,60,1.0,2672.2,822.1
+self,accept,confirmed by both methods,487,0.975,2827.8,832.0
+self,reject,not confirmed by background image,30,0.0,880.3,822.3
+self,accept,confirmed by both methods,205,0.932,910.8,826.4
+self,accept,confirmed by both methods,341,1.0,2756.0,828.8
+self,accept,confirmed by both methods,1139,1.0,2427.5,848.4
+self,reject,not confirmed by background image,114,0.412,981.7,827.8
+self,reject,not confirmed by background image,34,0.294,2899.3,824.5
+self,accept,confirmed by both methods,665,1.0,2606.6,844.6
+self,accept,confirmed by both methods,73,0.973,1051.1,830.5
+self,reject,not confirmed by background image,22,0.0,2389.1,829.7
+self,reject,not confirmed by background image,19,0.0,2592.7,829.3
+self,reject,not confirmed by background image,5,0.0,2912.2,827.4
+self,accept,confirmed by both methods,103,0.767,2688.3,833.3
+self,accept,confirmed by both methods,64,0.922,2918.4,834.9
+self,reject,not confirmed by background image,48,0.0,572.1,835.7
+self,reject,not confirmed by background image,2,0.0,2662.0,834.5
+self,reject,not confirmed by background image,4,0.0,951.0,835.2
+self,accept,confirmed by both methods,102,0.529,2880.5,843.5
+self,reject,not confirmed by background image,19,0.0,730.0,840.1
+self,accept,confirmed by both methods,496,1.0,2672.5,851.1
+self,reject,not confirmed by background image,45,0.0,940.5,842.8
+self,reject,not confirmed by background image,14,0.0,2534.4,841.9
+self,reject,not confirmed by background image,180,0.3,1038.1,847.3
+self,accept,confirmed by both methods,550,0.982,2899.9,862.6
+self,reject,not confirmed by background image,232,0.0,259.6,853.4
+self,accept,confirmed by both methods,2081,1.0,1444.9,874.3
+self,reject,not confirmed by background image,26,0.0,382.7,846.5
+self,accept,confirmed by both methods,186,0.57,1077.8,853.8
+self,accept,confirmed by both methods,230,0.522,1137.5,860.1
+self,accept,confirmed by both methods,103,1.0,2521.3,849.9
+self,accept,confirmed by both methods,1549,0.988,1268.2,871.7
+self,reject,not confirmed by background image,34,0.0,854.5,850.2
+self,accept,confirmed by both methods,503,0.934,1009.3,864.8
+self,reject,not confirmed by background image,14,0.0,644.6,850.4
+self,reject,not confirmed by background image,3,0.0,654.7,849.7
+self,accept,confirmed by both methods,49,1.0,2389.3,856.7
+self,reject,not confirmed by background image,17,0.0,225.0,854.6
+self,accept,confirmed by both methods,96,0.74,711.7,857.3
+self,reject,not confirmed by background image,11,0.0,2752.6,855.1
+self,accept,confirmed by both methods,2,1.0,1742.5,857.0
+self,accept,confirmed by both methods,118,0.644,1114.5,863.4
+self,accept,confirmed by both methods,130,1.0,2742.5,864.8
+self,accept,confirmed by both methods,192,0.693,622.4,868.6
+self,reject,not confirmed by background image,40,0.15,834.2,867.4
+self,accept,confirmed by both methods,65,0.985,1470.2,869.6
+self,reject,not confirmed by background image,19,0.0,858.1,868.0
+self,accept,confirmed by both methods,5,1.0,2588.4,868.2
+self,reject,not confirmed by background image,107,0.224,580.8,873.2
+self,accept,confirmed by both methods,30,0.567,774.3,869.9
+self,reject,not confirmed by background image,4,0.0,2607.0,868.2
+self,accept,confirmed by both methods,32,0.969,2785.0,870.5
+self,accept,confirmed by both methods,22,0.727,1287.9,870.9
+self,reject,not confirmed by background image,1,0.0,1140.0,871.0
+self,accept,confirmed by both methods,50,0.62,2662.6,875.6
+self,accept,confirmed by both methods,47,1.0,2602.4,875.2
+self,accept,confirmed by both methods,11,1.0,2459.3,874.5
+self,accept,confirmed by both methods,124,1.0,2507.1,876.7
+self,reject,not confirmed by background image,1,0.0,2704.0,874.0
+self,accept,confirmed by both methods,62,1.0,905.3,878.5
+self,reject,not confirmed by background image,3,0.0,2690.0,875.0
+self,accept,confirmed by both methods,258,0.74,2392.0,885.4
+self,reject,not confirmed by background image,1,0.0,2639.0,876.0
+self,accept,confirmed by both methods,103,0.845,2710.8,880.9
+self,reject,not confirmed by background image,4,0.0,545.5,877.5
+self,accept,confirmed by both methods,23,1.0,2790.1,880.5
+self,accept,confirmed by both methods,54,1.0,2441.4,883.7
+self,reject,not confirmed by background image,24,0.0,954.2,882.9
+self,accept,confirmed by both methods,3,1.0,2537.0,881.0
+self,reject,not confirmed by background image,2,0.0,888.5,882.0
+self,accept,confirmed by both methods,259,1.0,2651.1,889.7
+self,reject,not confirmed by background image,14,0.0,2483.5,884.3
+self,reject,not confirmed by background image,45,0.0,2553.0,886.6
+self,reject,not confirmed by background image,8,0.0,2674.0,884.5
+self,reject,not confirmed by background image,64,0.0,740.5,887.6
+self,reject,not confirmed by background image,20,0.0,2463.1,886.0
+self,accept,confirmed by both methods,18,1.0,2581.1,884.8
+self,accept,confirmed by both methods,39,0.821,2429.7,888.4
+self,reject,not confirmed by background image,19,0.0,1253.2,888.0
+self,accept,confirmed by both methods,31,0.774,1433.8,888.2
+self,reject,not confirmed by background image,18,0.0,2572.1,888.4
+self,reject,not confirmed by background image,9,0.0,1159.7,888.3
+self,reject,not confirmed by background image,2,0.0,2197.0,887.5
+self,reject,not confirmed by background image,20,0.0,2681.2,888.8
+self,accept,confirmed by both methods,41,0.805,2493.0,891.0
+self,accept,confirmed by both methods,108,0.972,2543.2,893.1
+self,reject,not confirmed by background image,155,0.142,671.1,895.9
+self,reject,not confirmed by background image,18,0.0,2455.5,891.0
+self,accept,confirmed by both methods,534,1.0,2692.4,906.1
+self,accept,confirmed by both methods,96,0.688,2787.7,895.0
+self,accept,confirmed by both methods,102,0.814,2599.3,895.8
+self,accept,confirmed by both methods,386,1.0,2444.5,902.8
+self,reject,not confirmed by background image,86,0.0,813.5,899.3
+self,accept,confirmed by both methods,79,1.0,1678.9,899.2
+self,reject,not confirmed by background image,217,0.382,561.1,903.3
+self,accept,confirmed by both methods,384,0.88,1091.8,909.4
+self,accept,confirmed by both methods,10,1.0,2395.7,897.4
+self,reject,not confirmed by background image,25,0.0,2553.0,899.0
+self,accept,confirmed by both methods,251,1.0,2589.4,909.1
+self,accept,confirmed by both methods,514,0.998,2772.2,912.8
+self,reject,not confirmed by background image,36,0.0,774.2,902.4
+self,accept,confirmed by both methods,84,0.976,1738.0,904.4
+self,accept,confirmed by both methods,67,0.881,936.5,904.6
+self,accept,confirmed by both methods,245,0.616,1033.3,910.2
+self,accept,confirmed by both methods,13,1.0,2392.5,902.8
+self,accept,confirmed by both methods,799,1.0,2516.7,922.7
+self,reject,not confirmed by background image,2,0.0,970.5,902.0
+self,accept,confirmed by both methods,265,0.74,725.8,911.9
+self,reject,not confirmed by background image,34,0.412,978.9,907.1
+self,reject,not confirmed by background image,17,0.0,918.5,909.4
+self,reject,not confirmed by background image,4,0.0,2576.5,909.5
+self,accept,confirmed by both methods,65,0.815,2390.2,913.6
+self,accept,confirmed by both methods,21,1.0,2570.2,914.6
+self,reject,not confirmed by background image,92,0.283,332.8,917.8
+self,accept,confirmed by both methods,39,0.692,1643.8,917.3
+self,reject,not confirmed by background image,2,0.0,849.5,915.0
+self,accept,confirmed by both methods,100,1.0,2405.4,919.4
+self,accept,confirmed by both methods,16,0.75,2621.5,917.0
+self,reject,not confirmed by background image,12,0.0,1672.0,918.5
+self,reject,not confirmed by background image,1,0.0,669.0,919.0
+self,accept,confirmed by both methods,34,0.765,1627.8,923.5
+self,accept,confirmed by both methods,42,0.857,1701.9,922.9
+self,reject,not confirmed by background image,12,0.0,666.7,922.7
+self,accept,confirmed by both methods,24,1.0,2734.2,922.5
+self,reject,not confirmed by background image,12,0.0,1731.2,924.0
+self,accept,confirmed by both methods,188,0.856,2643.4,929.4
+self,reject,not confirmed by background image,13,0.0,2591.4,925.6
+self,accept,confirmed by both methods,182,0.89,2426.3,933.0
+self,reject,not confirmed by background image,6,0.0,2824.0,925.5
+self,accept,confirmed by both methods,142,0.965,836.7,933.7
+self,reject,not confirmed by background image,53,0.0,1120.8,932.1
+self,reject,not confirmed by background image,26,0.0,2612.2,928.5
+self,accept,confirmed by both methods,8,0.75,2745.4,926.4
+self,reject,not confirmed by background image,104,0.0,195.8,932.3
+self,accept,confirmed by both methods,1,1.0,2582.0,929.0
+self,reject,not confirmed by background image,21,0.0,2830.4,930.4
+self,accept,confirmed by both methods,107,0.785,2753.7,934.3
+self,reject,not confirmed by background image,12,0.0,35.5,932.7
+self,reject,not confirmed by background image,18,0.0,2718.1,933.1
+self,accept,confirmed by both methods,31,0.71,2854.9,932.9
+self,accept,confirmed by both methods,5,1.0,2589.8,932.4
+self,reject,not confirmed by background image,20,0.0,2724.9,933.6
+self,accept,confirmed by both methods,112,0.705,799.9,942.9
+self,accept,confirmed by both methods,401,0.651,998.9,940.1
+self,reject,not confirmed by background image,29,0.0,641.0,935.2
+self,reject,not confirmed by background image,48,0.0,1138.8,940.1
+self,accept,confirmed by both methods,180,0.994,2822.2,941.6
+self,accept,confirmed by both methods,35,0.6,2864.2,938.4
+self,reject,not confirmed by background image,1,0.0,2605.0,937.0
+self,reject,not confirmed by background image,8,0.0,772.1,938.9
+self,accept,confirmed by both methods,4,1.0,920.5,939.5
+self,accept,confirmed by both methods,479,1.0,2626.2,953.4
+self,reject,not confirmed by background image,52,0.0,957.0,944.9
+self,accept,confirmed by both methods,491,1.0,2738.1,952.5
+self,reject,not confirmed by background image,5,0.0,602.6,941.8
+self,accept,confirmed by both methods,22,0.773,909.0,943.0
+self,reject,not confirmed by background image,17,0.0,2168.4,942.9
+self,accept,confirmed by both methods,79,0.62,2590.5,946.1
+self,accept,confirmed by both methods,19,1.0,779.7,943.0
+self,accept,confirmed by both methods,164,0.512,1077.9,950.7
+self,reject,not confirmed by background image,5,0.0,2943.6,942.2
+self,reject,not confirmed by background image,27,0.0,318.7,944.4
+self,accept,confirmed by both methods,49,1.0,2498.2,945.2
+self,accept,confirmed by both methods,269,1.0,2854.4,951.7
+self,reject,not confirmed by background image,5,0.0,1109.8,944.4
+self,accept,confirmed by both methods,429,1.0,2410.5,958.7
+self,accept,confirmed by both methods,257,0.661,546.4,954.6
+self,reject,not confirmed by background image,13,0.0,1126.0,947.0
+self,accept,confirmed by both methods,22,1.0,2511.4,948.3
+self,accept,confirmed by both methods,27,0.519,2950.0,947.3
+self,accept,confirmed by both methods,126,1.0,2587.1,956.7
+self,reject,not confirmed by background image,18,0.0,1114.0,950.5
+self,reject,not confirmed by background image,9,0.0,1120.4,949.9
+self,reject,not confirmed by background image,46,0.174,2474.7,954.3
+self,accept,confirmed by both methods,3,1.0,2484.0,949.0
+self,reject,not confirmed by background image,5,0.0,2518.8,949.4
+self,reject,not confirmed by background image,29,0.0,733.8,953.3
+self,reject,not confirmed by background image,14,0.0,1127.5,954.3
+self,accept,confirmed by both methods,40,0.6,2484.2,955.9
+self,accept,confirmed by both methods,223,0.969,2942.2,959.4
+self,reject,not confirmed by background image,39,0.0,2536.6,958.8
+self,accept,confirmed by both methods,9,1.0,2666.2,956.6
+self,accept,confirmed by both methods,287,0.854,1126.9,963.9
+self,reject,not confirmed by background image,36,0.0,2675.2,960.9
+self,reject,not confirmed by background image,6,0.0,425.8,959.8
+self,accept,confirmed by both methods,14,1.0,2561.1,961.1
+self,accept,confirmed by both methods,713,1.0,2507.7,986.6
+self,accept,confirmed by both methods,72,0.708,2524.3,964.9
+self,accept,confirmed by both methods,141,0.858,2575.4,972.5
+self,reject,not confirmed by background image,24,0.0,846.0,968.7
+self,reject,not confirmed by background image,15,0.0,722.3,969.4
+self,reject,not confirmed by background image,44,0.318,1054.8,972.1
+self,accept,confirmed by both methods,100,0.78,1074.8,972.8
+self,accept,confirmed by both methods,211,1.0,2659.3,976.3
+self,reject,not confirmed by background image,10,0.0,1033.2,972.9
+self,accept,confirmed by both methods,146,0.87,911.1,978.1
+self,reject,not confirmed by background image,6,0.0,2535.5,972.7
+self,accept,confirmed by both methods,8,1.0,2607.0,974.2
+self,accept,confirmed by both methods,199,0.769,2390.4,985.0
+self,accept,confirmed by both methods,71,0.789,2692.7,978.8
+self,reject,not confirmed by background image,4,0.0,2381.8,978.0
+self,reject,not confirmed by background image,27,0.0,2619.9,978.9
+self,reject,not confirmed by background image,5,0.0,1027.2,978.6
+self,reject,not confirmed by background image,5,0.0,401.8,979.4
+self,reject,not confirmed by background image,16,0.0,1021.0,980.5
+self,accept,confirmed by both methods,81,0.568,976.2,985.5
+self,accept,confirmed by both methods,458,0.934,2561.6,993.1
+self,reject,not confirmed by background image,44,0.0,838.5,985.9
+self,reject,not confirmed by background image,6,0.0,791.8,984.2
+self,accept,confirmed by both methods,218,1.0,2608.2,989.9
+self,accept,confirmed by both methods,312,1.0,2680.1,993.3
+self,accept,confirmed by both methods,24,0.958,669.4,986.2
+self,reject,not confirmed by background image,31,0.0,785.9,987.8
+self,reject,not confirmed by background image,19,0.0,1151.2,989.3
+self,reject,not confirmed by background image,9,0.0,2799.9,987.4
+self,reject,not confirmed by background image,7,0.0,1042.0,990.7
+self,accept,confirmed by both methods,62,0.984,2463.3,993.5
+self,reject,not confirmed by background image,61,0.295,1078.2,996.2
+self,reject,not confirmed by background image,17,0.0,2729.8,992.5
+self,reject,not confirmed by background image,1,0.0,2792.0,991.0
+self,accept,confirmed by both methods,19,0.579,2912.3,994.2
+self,accept,confirmed by both methods,12,1.0,2397.3,995.7
+self,reject,not confirmed by background image,51,0.412,2446.2,999.9
+self,accept,confirmed by both methods,78,1.0,2723.4,1000.3
+self,reject,not confirmed by background image,27,0.0,864.2,1000.8
+self,reject,not confirmed by background image,6,0.0,1069.0,998.5
+self,reject,not confirmed by background image,29,0.0,2417.0,1001.0
+self,accept,confirmed by both methods,34,1.0,2637.6,999.6
+self,accept,confirmed by both methods,499,0.509,467.9,1013.6
+self,accept,confirmed by both methods,232,0.875,773.5,1009.2
+self,reject,not confirmed by background image,9,0.0,2500.4,1002.7
+self,accept,confirmed by both methods,47,0.553,2783.3,1005.0
+self,reject,not confirmed by background image,1,0.0,815.0,1003.0
+self,accept,confirmed by both methods,15,0.733,830.5,1004.7
+self,reject,not confirmed by background image,4,0.0,917.0,1003.2
+self,reject,not confirmed by background image,8,0.0,926.4,1004.2
+self,accept,confirmed by both methods,85,0.835,2408.5,1007.2
+self,accept,confirmed by both methods,197,0.518,1122.4,1015.4
+self,accept,confirmed by both methods,230,0.965,2913.8,1010.5
+self,reject,not confirmed by background image,3,0.0,368.7,1006.7
+self,accept,confirmed by both methods,594,0.968,2806.6,1026.4
+self,accept,confirmed by both methods,159,0.83,1179.4,1013.0
+self,accept,confirmed by both methods,70,1.0,2451.2,1010.4
+self,reject,not confirmed by background image,40,0.0,2624.4,1010.2
+self,accept,confirmed by both methods,228,0.974,982.5,1016.5
+self,accept,confirmed by both methods,35,1.0,1073.5,1010.3
+self,accept,confirmed by both methods,345,0.716,2489.8,1018.9
+self,accept,confirmed by both methods,8,1.0,2496.0,1008.5
+self,accept,confirmed by both methods,201,0.706,2663.6,1015.6
+self,reject,not confirmed by background image,2,0.0,364.5,1009.0
+self,reject,not confirmed by background image,5,0.0,2724.2,1009.6
+self,reject,not confirmed by background image,95,0.147,731.7,1021.0
+self,accept,confirmed by both methods,102,1.0,2714.6,1017.8
+self,accept,confirmed by both methods,836,1.0,2379.6,1036.8
+self,reject,not confirmed by background image,28,0.357,2448.9,1021.0
+self,accept,confirmed by both methods,159,0.981,2594.7,1026.2
+self,accept,confirmed by both methods,189,0.974,871.5,1027.8
+self,accept,confirmed by both methods,57,0.719,1155.0,1023.3
+self,accept,confirmed by both methods,27,0.593,905.7,1022.7
+self,reject,not confirmed by background image,77,0.065,1067.1,1027.3
+self,accept,confirmed by both methods,663,0.949,2644.5,1041.5
+self,reject,not confirmed by background image,36,0.0,2548.3,1027.6
+self,reject,not confirmed by background image,45,0.0,612.8,1026.4
+self,reject,not confirmed by background image,17,0.0,676.9,1025.4
+self,reject,not confirmed by background image,14,0.0,1056.4,1027.1
+self,reject,not confirmed by background image,20,0.0,1114.7,1030.0
+self,accept,confirmed by both methods,180,1.0,2463.5,1035.9
+self,accept,confirmed by both methods,32,0.812,2556.7,1028.7
+self,reject,not confirmed by background image,24,0.0,1015.3,1030.2
+self,reject,not confirmed by background image,25,0.0,2734.3,1030.0
+self,reject,not confirmed by background image,1,0.0,1002.0,1030.0
+self,reject,not confirmed by background image,3,0.0,1104.3,1032.3
+self,accept,confirmed by both methods,87,1.0,2496.4,1036.3
+self,accept,confirmed by both methods,174,1.0,2725.9,1040.8
+self,accept,confirmed by both methods,747,0.93,2577.3,1054.2
+self,accept,confirmed by both methods,3,1.0,2448.0,1039.0
+self,reject,not confirmed by background image,6,0.0,1119.8,1043.8
+self,reject,not confirmed by background image,79,0.0,928.4,1050.3
+self,reject,not confirmed by background image,29,0.172,1163.1,1050.2
+self,accept,confirmed by both methods,7,1.0,2444.3,1047.6
+self,reject,not confirmed by background image,55,0.2,3010.8,1049.3
+self,reject,not confirmed by background image,2,0.0,443.5,1048.0
+self,accept,confirmed by both methods,103,0.728,2341.5,1052.6
+self,accept,confirmed by both methods,36,0.611,708.5,1051.3
+self,reject,not confirmed by background image,14,0.0,2437.1,1052.4
+self,reject,not confirmed by background image,77,0.0,689.7,1053.6
+self,accept,confirmed by both methods,11,1.0,2517.8,1056.4
+self,accept,confirmed by both methods,20,0.8,2710.6,1058.6
+self,accept,confirmed by both methods,254,0.953,1032.6,1064.1
+self,accept,confirmed by both methods,52,0.731,1096.7,1061.6
+self,accept,confirmed by both methods,848,0.958,1160.3,1068.5
+self,accept,confirmed by both methods,51,1.0,2440.9,1062.2
+self,reject,not confirmed by background image,48,0.167,2491.2,1061.7
+self,accept,confirmed by both methods,17,1.0,2723.8,1059.5
+self,reject,not confirmed by background image,11,0.0,763.4,1060.1
+self,accept,confirmed by both methods,89,0.73,2527.5,1065.3
+self,reject,not confirmed by background image,70,0.171,991.8,1065.6
+self,accept,confirmed by both methods,127,1.0,2359.7,1067.1
+self,reject,not confirmed by background image,20,0.0,743.0,1063.8
+self,accept,confirmed by both methods,50,0.8,1060.1,1067.7
+self,reject,not confirmed by background image,18,0.0,957.9,1067.6
+self,reject,not confirmed by background image,13,0.0,2725.0,1068.0
+self,reject,not confirmed by background image,29,0.0,1087.3,1071.1
+self,accept,confirmed by both methods,583,1.0,2501.2,1080.6
+self,reject,not confirmed by background image,4,0.0,1011.5,1073.5
+self,accept,confirmed by both methods,223,1.0,2713.6,1079.2
+self,reject,not confirmed by background image,16,0.0,570.5,1075.5
+self,accept,confirmed by both methods,88,0.784,852.2,1079.1
+self,accept,confirmed by both methods,155,0.826,2379.9,1082.6
+self,accept,confirmed by both methods,133,0.752,749.8,1081.8
+self,accept,confirmed by both methods,119,0.739,1071.5,1084.3
+self,accept,confirmed by both methods,254,0.811,960.6,1093.7
+self,reject,not confirmed by background image,25,0.0,989.9,1089.5
+self,reject,not confirmed by background image,125,0.376,1193.7,1094.8
+self,accept,confirmed by both methods,102,0.706,2789.6,1089.5
+self,reject,not confirmed by background image,6,0.0,2429.2,1089.2
+self,reject,not confirmed by background image,79,0.0,228.6,1094.8
+self,accept,confirmed by both methods,73,1.0,2378.9,1097.7
+self,reject,not confirmed by background image,2,0.0,2437.5,1092.0
+self,accept,confirmed by both methods,117,1.0,2581.5,1097.5
+self,accept,confirmed by both methods,160,1.0,2436.8,1106.8
+self,reject,not confirmed by background image,26,0.0,1117.0,1098.9
+self,reject,not confirmed by background image,12,0.0,2805.1,1096.9
+self,reject,not confirmed by background image,37,0.0,730.3,1100.9
+self,reject,not confirmed by background image,37,0.0,2487.4,1100.2
+self,accept,confirmed by both methods,9,1.0,2500.7,1098.1
+self,reject,not confirmed by background image,16,0.0,2478.3,1100.3
+self,accept,confirmed by both methods,10,1.0,2602.1,1099.6
+self,accept,confirmed by both methods,542,0.993,2791.5,1118.2
+self,accept,confirmed by both methods,405,1.0,2360.5,1109.9
+self,accept,confirmed by both methods,64,0.625,2513.8,1110.0
+self,reject,not confirmed by background image,8,0.0,2801.5,1107.0
+self,accept,confirmed by both methods,82,0.866,1100.1,1111.2
+self,accept,confirmed by both methods,83,1.0,2477.7,1110.5
+self,accept,confirmed by both methods,138,0.877,2622.5,1112.5
+self,reject,not confirmed by background image,54,0.0,2571.7,1112.5
+self,reject,not confirmed by background image,11,0.0,916.2,1111.8
+self,accept,confirmed by both methods,272,1.0,2505.6,1125.7
+self,accept,confirmed by both methods,33,1.0,2702.9,1113.8
+self,reject,not confirmed by background image,8,0.0,908.5,1113.5
+self,accept,confirmed by both methods,165,0.848,1235.4,1119.6
+self,accept,confirmed by both methods,145,1.0,2683.4,1118.0
+self,reject,not confirmed by background image,7,0.0,2397.7,1115.3
+self,reject,not confirmed by background image,9,0.0,2373.3,1117.1
+self,reject,not confirmed by background image,103,0.252,380.0,1124.6
+self,reject,not confirmed by background image,17,0.0,1014.5,1120.6
+self,reject,not confirmed by background image,28,0.0,1042.5,1120.9
+self,reject,not confirmed by background image,18,0.0,1170.0,1120.5
+self,accept,confirmed by both methods,101,0.99,2336.5,1125.1
+self,accept,confirmed by both methods,685,1.0,2598.1,1132.9
+self,accept,confirmed by both methods,138,1.0,2385.0,1124.7
+self,accept,confirmed by both methods,88,0.875,2721.4,1123.3
+self,reject,not confirmed by background image,37,0.27,2347.3,1125.5
+self,reject,not confirmed by background image,20,0.0,2694.2,1125.9
+self,reject,not confirmed by background image,6,0.0,2448.0,1126.5
+self,accept,confirmed by both methods,62,0.516,1006.8,1130.3
+self,reject,not confirmed by background image,13,0.0,712.0,1129.7
+self,accept,confirmed by both methods,41,0.537,1208.8,1131.0
+self,reject,not confirmed by background image,22,0.0,2479.7,1129.5
+self,reject,not confirmed by background image,23,0.0,892.9,1131.1
+self,accept,confirmed by both methods,287,0.512,1126.3,1141.9
+self,accept,confirmed by both methods,505,1.0,2707.2,1141.5
+self,reject,not confirmed by background image,4,0.0,898.5,1131.5
+self,accept,confirmed by both methods,71,1.0,2443.7,1140.1
+self,reject,not confirmed by background image,6,0.0,706.0,1132.5
+self,reject,not confirmed by background image,18,0.0,966.0,1134.3
+self,reject,not confirmed by background image,2,0.0,956.5,1134.0
+self,accept,confirmed by both methods,111,0.694,1298.9,1138.9
+self,accept,confirmed by both methods,91,1.0,2478.1,1139.8
+self,accept,confirmed by both methods,326,1.0,2326.4,1143.1
+self,reject,not confirmed by background image,203,0.305,1089.4,1148.8
+self,accept,confirmed by both methods,872,0.929,1202.8,1163.6
+self,accept,confirmed by both methods,34,1.0,2369.0,1145.1
+self,accept,confirmed by both methods,83,1.0,2301.5,1149.9
+self,accept,confirmed by both methods,2237,0.997,1851.8,1179.3
+self,accept,confirmed by both methods,114,1.0,2412.6,1149.0
+self,accept,confirmed by both methods,317,0.918,1047.5,1161.5
+self,accept,confirmed by both methods,93,0.527,696.3,1150.4
+self,accept,confirmed by both methods,15,0.933,1892.3,1148.4
+self,accept,confirmed by both methods,33,1.0,2387.7,1149.2
+self,accept,confirmed by both methods,146,0.801,2532.8,1154.1
+self,accept,confirmed by both methods,50,1.0,1009.5,1152.0
+self,accept,confirmed by both methods,343,0.659,1289.9,1159.4
+self,accept,confirmed by both methods,2,1.0,2525.5,1148.0
+self,reject,not confirmed by background image,22,0.227,2358.7,1151.5
+self,accept,confirmed by both methods,222,0.689,972.1,1158.8
+self,reject,not confirmed by background image,13,0.0,2469.6,1151.6
+self,reject,not confirmed by background image,227,0.471,2427.6,1161.0
+self,accept,confirmed by both methods,57,0.982,2591.2,1153.2
+self,accept,confirmed by both methods,23,1.0,2399.9,1155.3
+self,accept,confirmed by both methods,206,1.0,2367.9,1164.8
+self,reject,not confirmed by background image,1,0.0,2494.0,1157.0
+self,reject,not confirmed by background image,85,0.0,206.7,1163.6
+self,reject,not confirmed by background image,170,0.3,924.0,1167.3
+self,reject,not confirmed by background image,12,0.0,2292.3,1160.8
+self,accept,confirmed by both methods,112,0.884,2298.8,1165.2
+self,accept,confirmed by both methods,557,0.995,2516.9,1175.5
+self,accept,confirmed by both methods,93,0.828,2616.0,1162.9
+self,accept,confirmed by both methods,6,1.0,2477.0,1161.5
+self,accept,confirmed by both methods,504,1.0,2597.8,1175.7
+self,reject,not confirmed by background image,4,0.0,675.5,1163.5
+self,reject,not confirmed by background image,58,0.207,812.1,1166.1
+self,accept,confirmed by both methods,29,1.0,2447.5,1167.4
+self,reject,not confirmed by background image,118,0.0,681.6,1171.0
+self,accept,confirmed by both methods,39,0.615,2398.3,1168.9
+self,reject,not confirmed by background image,141,0.44,886.5,1172.1
+self,reject,not confirmed by background image,105,0.0,532.1,1173.9
+self,accept,confirmed by both methods,70,1.0,1874.8,1174.0
+self,accept,confirmed by both methods,671,1.0,2406.2,1190.7
+self,accept,confirmed by both methods,147,1.0,2318.2,1177.7
+self,accept,confirmed by both methods,30,0.667,2696.1,1175.8
+self,reject,not confirmed by background image,6,0.0,2490.5,1178.5
+self,reject,not confirmed by background image,22,0.227,2483.0,1180.6
+self,reject,not confirmed by background image,164,0.171,1027.6,1188.7
+self,accept,confirmed by both methods,63,1.0,2447.5,1187.2
+self,accept,confirmed by both methods,64,1.0,2568.5,1185.8
+self,reject,not confirmed by background image,2,0.0,2688.0,1183.5
+self,accept,confirmed by both methods,119,0.765,2723.3,1188.2
+self,accept,confirmed by both methods,553,0.803,2704.7,1206.1
+self,reject,not confirmed by background image,142,0.352,666.5,1195.6
+self,accept,confirmed by both methods,199,0.663,2345.7,1198.2
+self,reject,not confirmed by background image,12,0.0,921.6,1191.8
+self,accept,confirmed by both methods,344,0.945,1090.2,1201.5
+self,accept,confirmed by both methods,1807,1.0,2050.3,1218.4
+self,accept,confirmed by both methods,195,1.0,2481.7,1195.8
+self,reject,not confirmed by background image,13,0.0,1868.4,1193.4
+self,reject,not confirmed by background image,4,0.0,2509.0,1192.2
+self,reject,not confirmed by background image,26,0.0,2557.5,1195.2
+self,reject,not confirmed by background image,4,0.0,488.5,1195.5
+self,accept,confirmed by both methods,161,0.708,890.5,1202.8
+self,accept,confirmed by both methods,142,0.894,2588.2,1199.6
+self,reject,not confirmed by background image,7,0.0,1825.0,1196.7
+self,accept,confirmed by both methods,29,1.0,2503.4,1198.9
+self,accept,confirmed by both methods,254,0.587,1180.3,1208.1
+self,reject,not confirmed by background image,18,0.0,495.7,1201.1
+self,accept,confirmed by both methods,39,0.538,2448.8,1201.8
+self,reject,not confirmed by background image,145,0.152,510.4,1203.6
+self,reject,not confirmed by background image,22,0.0,2845.6,1202.1
+self,reject,not confirmed by background image,48,0.0,711.7,1204.6
+self,accept,confirmed by both methods,22,1.0,2440.8,1204.9
+self,accept,confirmed by both methods,537,1.0,2572.4,1218.0
+self,accept,confirmed by both methods,90,0.967,2858.7,1207.3
+self,reject,not confirmed by background image,29,0.0,1126.3,1206.6
+self,reject,not confirmed by background image,21,0.0,1138.4,1209.0
+self,accept,confirmed by both methods,163,0.558,1227.4,1217.8
+self,accept,confirmed by both methods,110,0.655,2482.6,1213.7
+self,accept,confirmed by both methods,166,0.717,1261.3,1217.5
+self,reject,not confirmed by background image,92,0.0,2673.8,1215.8
+self,accept,confirmed by both methods,431,0.998,995.3,1222.6
+self,accept,confirmed by both methods,905,1.0,2314.0,1231.5
+self,accept,confirmed by both methods,315,0.952,2848.8,1223.2
+self,accept,confirmed by both methods,4,1.0,2414.2,1221.8
+self,accept,confirmed by both methods,77,1.0,2545.2,1225.6
+self,accept,confirmed by both methods,16,1.0,2660.0,1222.8
+self,reject,not confirmed by background image,22,0.0,2040.7,1223.7
+self,reject,not confirmed by background image,13,0.0,2419.4,1225.6
+self,reject,not confirmed by background image,8,0.0,2409.5,1227.0
+self,reject,not confirmed by background image,8,0.0,1243.5,1228.0
+self,accept,confirmed by both methods,26,0.923,2035.0,1229.5
+self,reject,not confirmed by background image,10,0.0,2066.0,1230.8
+self,accept,confirmed by both methods,535,0.993,2677.9,1250.8
+self,accept,confirmed by both methods,659,0.907,1167.7,1243.9
+self,reject,not confirmed by background image,68,0.382,2488.0,1233.3
+self,accept,confirmed by both methods,99,0.859,2695.6,1233.8
+self,accept,confirmed by both methods,282,1.0,2423.5,1242.0
+self,accept,confirmed by both methods,96,0.802,2268.1,1241.8
+self,reject,not confirmed by background image,15,0.0,1126.1,1238.5
+self,accept,confirmed by both methods,462,0.97,1232.1,1251.6
+self,reject,not confirmed by background image,153,0.0,954.8,1245.9
+self,accept,confirmed by both methods,189,1.0,2480.9,1245.7
+self,accept,confirmed by both methods,58,0.69,1567.4,1245.5
+self,reject,not confirmed by background image,1,0.0,2277.0,1243.0
+self,reject,not confirmed by background image,2,0.0,571.0,1246.5
+self,reject,not confirmed by background image,10,0.0,1100.0,1249.8
+self,accept,confirmed by both methods,29,0.586,1077.9,1250.8
+self,accept,confirmed by both methods,27,1.0,2439.7,1254.8
+self,reject,not confirmed by background image,67,0.149,769.9,1256.7
+self,accept,confirmed by both methods,144,0.972,1056.0,1262.4
+self,accept,confirmed by both methods,87,1.0,2289.3,1261.2
+self,reject,not confirmed by background image,96,0.125,2477.2,1262.5
+self,accept,confirmed by both methods,7,0.714,2599.3,1256.6
+self,accept,confirmed by both methods,93,1.0,2379.9,1261.6
+self,reject,not confirmed by background image,5,0.0,2587.4,1258.4
+self,accept,confirmed by both methods,10,0.6,2607.3,1258.8
+self,accept,confirmed by both methods,39,0.692,2772.8,1259.4
+self,accept,confirmed by both methods,79,0.759,892.8,1262.1
+self,reject,not confirmed by background image,15,0.0,624.3,1261.2
+self,accept,confirmed by both methods,33,0.909,2516.6,1261.5
+self,accept,confirmed by both methods,97,0.753,916.2,1271.7
+self,accept,confirmed by both methods,30,0.8,1531.6,1263.6
+self,reject,not confirmed by background image,226,0.0,555.9,1268.0
+self,reject,not confirmed by background image,100,0.1,1132.9,1268.9
+self,accept,confirmed by both methods,42,1.0,2415.6,1264.5
+self,reject,not confirmed by background image,37,0.216,2781.7,1265.0
+self,accept,confirmed by both methods,7,1.0,2437.6,1264.3
+self,accept,confirmed by both methods,229,0.847,2619.5,1272.3
+self,reject,not confirmed by background image,57,0.0,2360.5,1272.7
+self,accept,confirmed by both methods,224,0.817,2536.1,1274.4
+self,accept,confirmed by both methods,82,0.537,2577.4,1270.8
+self,accept,confirmed by both methods,182,0.824,2307.6,1276.3
+self,accept,confirmed by both methods,4,1.0,2298.5,1270.5
+self,reject,not confirmed by background image,8,0.0,2405.9,1270.9
+self,reject,not confirmed by background image,3,0.0,1251.7,1271.7
+self,accept,confirmed by both methods,299,0.987,2771.9,1278.9
+self,reject,not confirmed by background image,25,0.0,1088.8,1273.8
+self,accept,confirmed by both methods,55,1.0,2473.9,1274.9
+self,reject,not confirmed by background image,1,0.0,756.0,1273.0
+self,reject,not confirmed by background image,29,0.172,2369.6,1275.7
+self,accept,confirmed by both methods,47,0.66,2506.1,1276.1
+self,accept,confirmed by both methods,91,0.736,2395.4,1277.6
+self,accept,confirmed by both methods,107,0.729,830.8,1281.4
+self,reject,not confirmed by background image,14,0.0,996.7,1278.5
+self,reject,not confirmed by background image,103,0.311,500.2,1284.7
+self,reject,not confirmed by background image,145,0.4,1043.4,1286.0
+self,accept,confirmed by both methods,109,0.899,1616.2,1285.2
+self,accept,confirmed by both methods,664,1.0,2520.9,1305.6
+self,reject,not confirmed by background image,8,0.0,848.5,1283.0
+self,accept,confirmed by both methods,41,0.537,2355.0,1286.9
+self,accept,confirmed by both methods,17,1.0,2343.4,1285.3
+self,reject,not confirmed by background image,38,0.0,2472.7,1286.0
+self,reject,not confirmed by background image,127,0.142,720.4,1289.2
+self,accept,confirmed by both methods,44,0.886,1234.1,1288.0
+self,accept,confirmed by both methods,679,0.997,2598.5,1302.8
+self,accept,confirmed by both methods,87,0.966,930.8,1288.9
+self,accept,confirmed by both methods,199,0.744,1175.7,1291.8
+self,accept,confirmed by both methods,676,1.0,2280.2,1300.1
+self,reject,not confirmed by background image,9,0.0,2335.1,1289.2
+self,accept,confirmed by both methods,407,1.0,2386.1,1299.4
+self,accept,confirmed by both methods,317,0.981,1093.6,1306.6
+self,accept,confirmed by both methods,204,1.0,2468.5,1300.1
+self,reject,not confirmed by background image,14,0.0,1235.5,1294.5
+self,accept,confirmed by both methods,37,1.0,2337.4,1297.5
+self,reject,not confirmed by background image,22,0.0,620.5,1297.7
+self,accept,confirmed by both methods,38,1.0,2420.0,1300.1
+self,reject,not confirmed by background image,15,0.0,613.9,1298.6
+self,reject,not confirmed by background image,81,0.333,1270.6,1302.3
+self,reject,not confirmed by background image,43,0.372,1215.1,1303.3
+self,accept,confirmed by both methods,128,0.883,1559.5,1306.8
+self,reject,not confirmed by background image,1,0.0,620.0,1302.0
+self,accept,confirmed by both methods,34,0.618,1579.4,1304.2
+self,reject,not confirmed by background image,28,0.0,1042.2,1307.7
+self,reject,not confirmed by background image,187,0.364,910.4,1311.6
+self,reject,not confirmed by background image,6,0.0,1609.5,1305.0
+self,accept,confirmed by both methods,64,0.859,2245.5,1308.2
+self,reject,not confirmed by background image,17,0.0,1241.6,1307.9
+self,reject,not confirmed by background image,2,0.0,1115.5,1307.5
+self,accept,confirmed by both methods,14,1.0,2341.1,1309.2
+self,accept,confirmed by both methods,388,0.51,859.6,1324.3
+self,reject,not confirmed by background image,1,0.0,583.0,1310.0
+self,reject,not confirmed by background image,55,0.0,2328.9,1316.6
+self,accept,confirmed by both methods,163,0.847,1018.9,1319.4
+self,reject,not confirmed by background image,11,0.0,2384.6,1315.1
+self,accept,confirmed by both methods,3,1.0,2486.3,1315.7
+self,reject,not confirmed by background image,8,0.0,961.9,1317.1
+self,reject,not confirmed by background image,49,0.0,988.8,1319.1
+self,accept,confirmed by both methods,807,0.95,1155.5,1331.3
+self,reject,not confirmed by background image,3,0.0,2462.0,1316.0
+self,accept,confirmed by both methods,67,1.0,2262.5,1321.5
+self,reject,not confirmed by background image,6,0.0,2339.0,1319.5
+self,reject,not confirmed by background image,49,0.0,2495.4,1321.8
+self,accept,confirmed by both methods,47,1.0,2376.4,1323.4
+self,accept,confirmed by both methods,120,1.0,2457.0,1327.8
+self,accept,confirmed by both methods,33,0.848,1521.1,1325.3
+self,accept,confirmed by both methods,476,0.962,1221.6,1342.8
+self,accept,confirmed by both methods,197,1.0,2485.9,1333.5
+self,reject,not confirmed by background image,216,0.037,596.7,1332.4
+self,accept,confirmed by both methods,451,1.0,2346.1,1336.4
+self,accept,confirmed by both methods,14,0.571,2649.8,1326.7
+self,accept,confirmed by both methods,57,0.772,2736.1,1329.8
+self,accept,confirmed by both methods,100,0.5,2276.6,1333.4
+self,accept,confirmed by both methods,98,0.867,900.6,1333.5
+self,reject,not confirmed by background image,13,0.0,725.8,1332.2
+self,reject,not confirmed by background image,1,0.0,2658.0,1331.0
+self,accept,confirmed by both methods,193,0.907,966.8,1339.6
+self,accept,confirmed by both methods,119,1.0,2396.6,1338.5
+self,accept,confirmed by both methods,47,0.596,2746.3,1337.1
+self,accept,confirmed by both methods,130,1.0,2651.1,1341.6
+self,reject,not confirmed by background image,24,0.333,2808.6,1338.0
+self,accept,confirmed by both methods,84,0.976,2695.5,1340.3
+self,reject,not confirmed by background image,2,0.0,2632.5,1338.0
+self,accept,confirmed by both methods,88,0.977,2673.5,1342.1
+self,reject,not confirmed by background image,3,0.0,884.3,1339.7
+self,accept,confirmed by both methods,466,1.0,2259.2,1349.6
+self,accept,confirmed by both methods,357,0.983,2736.0,1351.4
+self,reject,not confirmed by background image,21,0.0,815.2,1344.9
+self,accept,confirmed by both methods,144,0.625,2461.5,1349.4
+self,accept,confirmed by both methods,78,1.0,2515.1,1346.6
+self,reject,not confirmed by background image,4,0.0,695.5,1345.5
+self,accept,confirmed by both methods,125,1.0,2632.8,1350.5
+self,accept,confirmed by both methods,215,0.665,845.6,1357.1
+self,accept,confirmed by both methods,308,0.964,2813.0,1355.3
+self,reject,not confirmed by background image,2,0.0,392.5,1351.0
+self,reject,not confirmed by background image,100,0.44,1088.0,1354.5
+self,reject,not confirmed by background image,5,0.0,2979.2,1351.4
+self,accept,confirmed by both methods,22,1.0,2228.4,1354.5
+self,reject,not confirmed by background image,32,0.0,1054.3,1357.0
+self,accept,confirmed by both methods,30,0.933,2575.9,1358.9
+self,accept,confirmed by both methods,82,0.841,2225.1,1364.3
+self,reject,not confirmed by background image,15,0.0,2499.1,1360.6
+self,accept,confirmed by both methods,413,1.0,2448.6,1371.8
+self,reject,not confirmed by background image,12,0.0,1024.2,1363.0
+self,reject,not confirmed by background image,56,0.25,2587.9,1365.5
+self,accept,confirmed by both methods,8,1.0,2354.5,1363.5
+self,reject,not confirmed by background image,18,0.278,2854.0,1364.7
+self,reject,not confirmed by background image,56,0.0,1107.1,1368.3
+self,reject,not confirmed by background image,31,0.0,819.0,1367.4
+self,reject,not confirmed by background image,10,0.0,2345.0,1366.5
+self,accept,confirmed by both methods,70,1.0,2489.2,1369.0
+self,reject,not confirmed by background image,25,0.0,1247.1,1371.4
+self,reject,not confirmed by background image,7,0.0,2355.0,1370.3
+self,accept,confirmed by both methods,276,1.0,2576.9,1378.9
+self,reject,not confirmed by background image,124,0.403,791.7,1375.1
+self,accept,confirmed by both methods,122,1.0,2243.5,1375.2
+self,accept,confirmed by both methods,491,1.0,2420.0,1393.8
+self,accept,confirmed by both methods,39,0.974,2534.2,1376.3
+self,accept,confirmed by both methods,34,0.647,2669.9,1377.0
+self,reject,not confirmed by background image,26,0.0,909.2,1377.7
+self,accept,confirmed by both methods,400,0.682,1159.4,1383.8
+self,accept,confirmed by both methods,226,0.827,1065.3,1386.3
+self,reject,not confirmed by background image,10,0.0,903.2,1378.0
+self,reject,not confirmed by background image,65,0.0,1112.4,1381.4
+self,accept,confirmed by both methods,53,1.0,2327.2,1380.2
+self,accept,confirmed by both methods,128,0.734,2262.7,1386.6
+self,reject,not confirmed by background image,10,0.0,2550.2,1381.0
+self,accept,confirmed by both methods,135,0.652,2678.6,1387.1
+self,reject,not confirmed by background image,145,0.103,692.4,1387.9
+self,accept,confirmed by both methods,373,0.767,860.5,1389.7
+self,reject,not confirmed by background image,6,0.0,1104.0,1382.5
+self,accept,confirmed by both methods,52,0.865,2542.4,1384.9
+self,accept,confirmed by both methods,53,0.925,2736.2,1385.7
+self,reject,not confirmed by background image,10,0.0,2524.8,1385.0
+self,accept,confirmed by both methods,83,1.0,2492.0,1388.3
+self,accept,confirmed by both methods,22,0.636,990.7,1387.5
+self,reject,not confirmed by background image,14,0.0,2315.9,1387.9
+self,reject,not confirmed by background image,4,0.0,2645.5,1387.5
+self,accept,confirmed by both methods,512,1.0,2532.9,1403.3
+self,reject,not confirmed by background image,12,0.0,2324.8,1389.9
+self,accept,confirmed by both methods,53,0.566,2344.6,1392.9
+self,accept,confirmed by both methods,23,1.0,2362.2,1390.6
+self,accept,confirmed by both methods,18,1.0,2319.3,1395.8
+self,accept,confirmed by both methods,113,0.522,1267.6,1402.0
+self,accept,confirmed by both methods,494,1.0,2241.6,1409.2
+self,reject,not confirmed by background image,19,0.0,1205.6,1398.9
+self,accept,confirmed by both methods,639,0.994,2662.0,1415.2
+self,reject,not confirmed by background image,2,0.0,959.0,1401.5
+self,reject,not confirmed by background image,97,0.124,1036.8,1406.0
+self,accept,confirmed by both methods,105,0.648,1239.7,1406.5
+self,reject,not confirmed by background image,45,0.0,737.4,1406.8
+self,accept,confirmed by both methods,24,1.0,2298.2,1403.6
+self,reject,not confirmed by background image,119,0.042,633.8,1408.1
+self,accept,confirmed by both methods,50,1.0,2500.6,1406.2
+self,accept,confirmed by both methods,210,1.0,2392.7,1412.1
+self,reject,not confirmed by background image,2,0.0,729.5,1407.0
+self,reject,not confirmed by background image,7,0.0,2288.9,1408.3
+self,accept,confirmed by both methods,856,0.935,1130.1,1433.4
+self,accept,confirmed by both methods,77,0.987,1954.6,1412.8
+self,accept,confirmed by both methods,24,1.0,2468.8,1410.7
+self,reject,not confirmed by background image,5,0.0,2489.2,1408.6
+self,accept,confirmed by both methods,41,1.0,2329.4,1413.8
+self,accept,confirmed by both methods,25,1.0,2374.5,1411.7
+self,accept,confirmed by both methods,5,1.0,2450.0,1413.0
+self,accept,confirmed by both methods,7,1.0,2457.7,1413.6
+self,accept,confirmed by both methods,149,1.0,2484.8,1417.2
+self,accept,confirmed by both methods,19,1.0,2291.4,1415.2
+self,accept,confirmed by both methods,677,0.947,1224.8,1439.2
+self,accept,confirmed by both methods,72,1.0,2364.7,1419.9
+self,reject,not confirmed by background image,12,0.0,701.8,1418.7
+self,accept,confirmed by both methods,10,1.0,2283.8,1422.1
+self,accept,confirmed by both methods,154,0.669,2470.2,1426.0
+self,accept,confirmed by both methods,16,0.5,2922.1,1421.7
+self,reject,not confirmed by background image,11,0.0,841.1,1424.6
+self,accept,confirmed by both methods,256,0.82,2222.4,1433.3
+self,accept,confirmed by both methods,164,1.0,2349.6,1430.7
+self,accept,confirmed by both methods,36,0.611,2439.4,1425.9
+self,reject,not confirmed by background image,27,0.0,982.0,1428.3
+self,accept,confirmed by both methods,589,0.854,862.9,1440.3
+self,reject,not confirmed by background image,57,0.211,2269.5,1432.1
+self,accept,confirmed by both methods,38,0.763,1918.5,1431.0
+self,accept,confirmed by both methods,281,0.961,1015.4,1436.0
+self,reject,not confirmed by background image,17,0.0,1948.5,1432.4
+self,reject,not confirmed by background image,3,0.0,2413.3,1431.3
+self,accept,confirmed by both methods,13,0.846,2539.9,1431.8
+self,reject,not confirmed by background image,18,0.0,2294.9,1433.9
+self,accept,confirmed by both methods,429,1.0,2452.1,1446.5
+self,reject,not confirmed by background image,26,0.0,975.5,1434.3
+self,accept,confirmed by both methods,169,1.0,2327.1,1437.8
+self,reject,not confirmed by background image,204,0.402,707.2,1440.0
+self,reject,not confirmed by background image,2,0.0,2381.5,1434.0
+self,accept,confirmed by both methods,1,1.0,2386.0,1434.0
+self,accept,confirmed by both methods,65,0.677,2554.9,1437.5
+self,reject,not confirmed by background image,36,0.222,2235.4,1437.9
+self,reject,not confirmed by background image,14,0.0,2528.5,1437.7
+self,accept,confirmed by both methods,91,0.681,2501.8,1444.3
+self,reject,not confirmed by background image,74,0.0,423.6,1443.5
+self,reject,not confirmed by background image,30,0.4,2411.4,1444.0
+self,reject,not confirmed by background image,20,0.0,2265.2,1445.7
+self,accept,confirmed by both methods,296,1.0,2297.8,1450.8
+self,accept,confirmed by both methods,336,1.0,2389.9,1459.0
+self,reject,not confirmed by background image,30,0.0,2484.6,1445.6
+self,accept,confirmed by both methods,330,1.0,2543.8,1453.6
+self,reject,not confirmed by background image,74,0.0,581.1,1449.2
+self,reject,not confirmed by background image,33,0.0,2404.2,1448.9
+self,accept,confirmed by both methods,251,0.721,962.2,1456.7
+self,accept,confirmed by both methods,3,1.0,2227.3,1454.3
+self,reject,not confirmed by background image,2,0.0,2260.5,1455.0
+self,accept,confirmed by both methods,18,1.0,2335.1,1456.6
+self,accept,confirmed by both methods,200,1.0,2493.7,1463.4
+self,reject,not confirmed by background image,41,0.439,2363.2,1462.1
+self,reject,not confirmed by background image,13,0.0,2760.4,1460.2
+self,accept,confirmed by both methods,205,1.0,2265.5,1466.8
+self,accept,confirmed by both methods,2,1.0,2436.5,1460.0
+self,reject,not confirmed by background image,11,0.0,833.9,1461.8
+self,reject,not confirmed by background image,28,0.0,907.8,1463.7
+self,reject,not confirmed by background image,1,0.0,843.0,1463.0
+self,accept,confirmed by both methods,245,1.0,2335.5,1475.6
+self,reject,not confirmed by background image,13,0.0,2767.1,1465.2
+self,reject,not confirmed by background image,147,0.0,399.6,1471.0
+self,reject,not confirmed by background image,16,0.0,2353.5,1465.9
+self,reject,not confirmed by background image,6,0.0,2464.5,1466.0
+self,accept,confirmed by both methods,293,0.536,1197.6,1479.7
+self,reject,not confirmed by background image,83,0.289,818.0,1472.7
+self,accept,confirmed by both methods,335,1.0,2444.8,1477.0
+self,reject,not confirmed by background image,9,0.0,2454.7,1467.9
+self,accept,confirmed by both methods,188,0.995,2759.8,1475.8
+self,reject,not confirmed by background image,3,0.0,418.0,1470.0
+self,reject,not confirmed by background image,35,0.0,573.0,1472.6
+self,accept,confirmed by both methods,166,0.777,1939.1,1477.5
+self,reject,not confirmed by background image,32,0.0,2221.1,1472.9
+self,accept,confirmed by both methods,44,1.0,2358.9,1475.5
+self,reject,not confirmed by background image,4,0.0,1242.5,1475.0
+self,reject,not confirmed by background image,37,0.0,2866.4,1479.0
+self,reject,not confirmed by background image,2,0.0,1159.5,1476.0
+self,accept,confirmed by both methods,12,1.0,2389.8,1478.8
+self,reject,not confirmed by background image,195,0.385,1094.2,1485.4
+self,reject,not confirmed by background image,196,0.423,872.6,1485.8
+self,reject,not confirmed by background image,51,0.0,2507.1,1480.7
+self,reject,not confirmed by background image,47,0.0,1028.8,1482.6
+self,accept,confirmed by both methods,258,0.74,2306.9,1490.1
+self,reject,not confirmed by background image,2,0.0,650.5,1480.0
+self,reject,not confirmed by background image,30,0.0,739.5,1483.4
+self,accept,confirmed by both methods,23,1.0,2400.2,1483.0
+self,reject,not confirmed by background image,11,0.0,1020.3,1484.0
+self,reject,not confirmed by background image,48,0.208,1270.0,1487.6
+self,accept,confirmed by both methods,285,1.0,2494.3,1493.8
+self,reject,not confirmed by background image,10,0.0,2259.2,1487.5
+self,reject,not confirmed by background image,15,0.0,1153.9,1488.6
+self,reject,not confirmed by background image,4,0.0,1262.5,1491.5
+self,accept,confirmed by both methods,32,0.75,1897.5,1495.3
+self,accept,confirmed by both methods,36,1.0,2430.9,1496.5
+self,reject,not confirmed by background image,11,0.0,2260.9,1495.6
+self,reject,not confirmed by background image,23,0.478,2736.3,1495.1
+self,reject,not confirmed by background image,13,0.0,1927.4,1496.6
+self,accept,confirmed by both methods,18,1.0,2443.1,1496.4
+self,reject,not confirmed by background image,102,0.0,635.8,1499.5
+self,reject,not confirmed by background image,18,0.0,2401.5,1497.5
+self,reject,not confirmed by background image,18,0.0,2331.7,1498.9
+self,reject,not confirmed by background image,24,0.0,2746.7,1500.6
+self,accept,confirmed by both methods,22,1.0,2542.0,1501.7
+self,reject,not confirmed by background image,51,0.0,791.7,1503.7
+self,accept,confirmed by both methods,21,0.714,2554.6,1502.6
+self,reject,not confirmed by background image,1,0.0,1145.0,1502.0
+self,accept,confirmed by both methods,199,0.97,1234.5,1512.8
+self,reject,not confirmed by background image,3,0.0,2221.7,1502.3
+self,accept,confirmed by both methods,78,1.0,2396.7,1506.4
+self,reject,not confirmed by background image,113,0.398,718.8,1508.8
+self,accept,confirmed by both methods,754,1.0,2284.6,1523.2
+self,accept,confirmed by both methods,586,0.935,1188.7,1525.4
+self,accept,confirmed by both methods,174,0.747,2373.0,1512.1
+self,accept,confirmed by both methods,88,0.784,2559.9,1508.9
+self,accept,confirmed by both methods,218,0.995,2738.0,1511.1
+self,reject,not confirmed by background image,3,0.0,2381.3,1505.7
+self,accept,confirmed by both methods,711,1.0,2201.4,1521.4
+self,reject,not confirmed by background image,4,0.0,1000.5,1507.5
+self,accept,confirmed by both methods,153,0.797,2459.3,1513.6
+self,reject,not confirmed by background image,13,0.0,2527.1,1511.9
+self,reject,not confirmed by background image,25,0.0,2535.7,1512.2
+self,reject,not confirmed by background image,10,0.0,2419.5,1513.8
+self,reject,not confirmed by background image,18,0.0,1028.9,1516.9
+self,accept,confirmed by both methods,537,1.0,2546.4,1530.4
+self,accept,confirmed by both methods,553,1.0,2358.1,1537.6
+self,accept,confirmed by both methods,232,0.991,2587.6,1525.4
+self,reject,not confirmed by background image,223,0.256,780.7,1527.3
+self,accept,confirmed by both methods,650,1.0,2437.7,1535.8
+self,accept,confirmed by both methods,535,0.845,1058.7,1537.4
+self,accept,confirmed by both methods,16,0.5,2680.5,1524.1
+self,reject,not confirmed by background image,44,0.0,950.8,1527.0
+self,reject,not confirmed by background image,17,0.0,685.5,1527.8
+self,accept,confirmed by both methods,458,0.596,1003.0,1538.7
+self,reject,not confirmed by background image,4,0.0,942.5,1528.5
+self,accept,confirmed by both methods,96,1.0,2628.1,1532.9
+self,reject,not confirmed by background image,37,0.0,1249.7,1532.4
+self,reject,not confirmed by background image,78,0.0,709.8,1535.2
+self,reject,not confirmed by background image,5,0.0,1119.8,1531.6
+self,accept,confirmed by both methods,234,0.991,2684.4,1538.5
+self,reject,not confirmed by background image,44,0.0,694.9,1536.0
+self,reject,not confirmed by background image,257,0.498,872.9,1541.7
+self,accept,confirmed by both methods,91,1.0,2659.5,1537.6
+self,reject,not confirmed by background image,13,0.0,2397.7,1536.0
+self,reject,not confirmed by background image,28,0.0,495.8,1539.9
+self,reject,not confirmed by background image,2,0.0,2161.0,1538.5
+self,reject,not confirmed by background image,8,0.0,1267.1,1541.1
+self,accept,confirmed by both methods,97,1.0,2178.8,1548.5
+self,reject,not confirmed by background image,124,0.0,579.2,1551.4
+self,reject,not confirmed by background image,102,0.0,75.4,1554.7
+self,accept,confirmed by both methods,3,1.0,948.3,1552.7
+self,reject,not confirmed by background image,7,0.0,1246.7,1553.0
+self,reject,not confirmed by background image,9,0.0,778.3,1555.6
+self,accept,confirmed by both methods,98,1.0,2254.5,1558.8
+self,accept,confirmed by both methods,10,1.0,2328.2,1555.4
+self,accept,confirmed by both methods,79,0.709,2593.5,1559.9
+self,reject,not confirmed by background image,1,0.0,773.0,1557.0
+self,accept,confirmed by both methods,553,0.752,844.6,1573.7
+self,reject,not confirmed by background image,188,0.394,2197.6,1565.5
+self,accept,confirmed by both methods,63,0.984,2661.7,1560.2
+self,accept,confirmed by both methods,297,0.953,1254.5,1564.2
+self,reject,not confirmed by background image,141,0.0,145.1,1567.9
+self,reject,not confirmed by background image,61,0.23,2234.2,1567.2
+self,accept,confirmed by both methods,148,0.662,2278.6,1568.7
+self,accept,confirmed by both methods,39,0.795,2631.7,1563.9
+self,accept,confirmed by both methods,2,1.0,2412.0,1565.5
+self,reject,not confirmed by background image,19,0.0,2567.9,1566.8
+self,accept,confirmed by both methods,21,1.0,2427.0,1568.1
+self,reject,not confirmed by background image,64,0.0,905.2,1571.5
+self,reject,not confirmed by background image,122,0.066,759.1,1574.4
+self,accept,confirmed by both methods,153,0.804,2491.1,1574.6
+self,accept,confirmed by both methods,7,1.0,2597.7,1568.4
+self,reject,not confirmed by background image,3,0.0,2243.7,1570.7
+self,reject,not confirmed by background image,14,0.0,2369.3,1571.5
+self,accept,confirmed by both methods,264,0.905,988.2,1577.6
+self,reject,not confirmed by background image,26,0.308,2591.5,1572.8
+self,reject,not confirmed by background image,9,0.0,2642.6,1572.7
+self,reject,not confirmed by background image,148,0.277,1206.4,1581.4
+self,accept,confirmed by both methods,10,1.0,2318.3,1573.8
+self,reject,not confirmed by background image,14,0.0,2360.5,1574.0
+self,accept,confirmed by both methods,363,0.928,2725.4,1588.3
+self,accept,confirmed by both methods,13,1.0,2334.0,1575.4
+self,reject,not confirmed by background image,7,0.0,2430.0,1575.3
+self,accept,confirmed by both methods,344,1.0,2258.0,1585.9
+self,accept,confirmed by both methods,1,1.0,2389.0,1576.0
+self,reject,not confirmed by background image,31,0.387,2451.3,1578.3
+self,accept,confirmed by both methods,557,0.996,2580.2,1595.7
+self,reject,not confirmed by background image,2,0.0,1149.0,1577.5
+self,accept,confirmed by both methods,974,1.0,2160.6,1597.0
+self,reject,not confirmed by background image,27,0.0,2299.2,1580.3
+self,reject,not confirmed by background image,20,0.4,2730.9,1579.1
+self,reject,not confirmed by background image,32,0.156,2422.2,1580.5
+self,accept,confirmed by both methods,2,1.0,2310.5,1579.0
+self,accept,confirmed by both methods,139,1.0,2351.7,1583.0
+self,accept,confirmed by both methods,298,1.0,2416.8,1594.6
+self,reject,not confirmed by background image,9,0.0,2645.2,1584.6
+self,accept,confirmed by both methods,653,1.0,2468.4,1601.7
+self,accept,confirmed by both methods,113,0.549,891.3,1593.9
+self,reject,not confirmed by background image,29,0.0,2308.4,1590.3
+self,accept,confirmed by both methods,42,1.0,2537.6,1590.9
+self,accept,confirmed by both methods,362,0.63,963.7,1599.7
+self,reject,not confirmed by background image,21,0.0,1256.6,1591.2
+self,accept,confirmed by both methods,412,0.951,2629.0,1602.5
+self,accept,confirmed by both methods,93,0.634,2333.9,1596.8
+self,reject,not confirmed by background image,6,0.0,1082.8,1592.8
+self,reject,not confirmed by background image,22,0.0,2393.1,1598.4
+self,accept,confirmed by both methods,215,0.963,1199.4,1602.6
+self,accept,confirmed by both methods,9,1.0,2299.0,1597.0
+self,accept,confirmed by both methods,35,1.0,2233.1,1598.6
+self,reject,not confirmed by background image,27,0.0,2220.6,1600.1
+self,reject,not confirmed by background image,8,0.0,2343.5,1602.0
+self,reject,not confirmed by background image,6,0.0,1281.0,1602.5
+self,reject,not confirmed by background image,2,0.0,2111.5,1604.0
+self,reject,not confirmed by background image,51,0.0,2277.5,1608.8
+self,reject,not confirmed by background image,2,0.0,2359.5,1604.0
+self,accept,confirmed by both methods,91,1.0,2384.7,1610.8
+self,accept,confirmed by both methods,585,0.858,941.3,1625.2
+self,accept,confirmed by both methods,636,1.0,2328.1,1621.4
+self,reject,not confirmed by background image,39,0.0,1128.9,1611.1
+self,accept,confirmed by both methods,48,0.708,2115.1,1611.0
+self,reject,not confirmed by background image,6,0.0,2223.0,1608.5
+self,reject,not confirmed by background image,8,0.0,2232.9,1608.9
+self,accept,confirmed by both methods,60,0.667,2264.5,1612.6
+self,accept,confirmed by both methods,313,0.911,1252.7,1621.3
+self,reject,not confirmed by background image,4,0.0,558.5,1614.0
+self,reject,not confirmed by background image,131,0.0,711.7,1617.5
+self,accept,confirmed by both methods,167,0.868,1063.6,1621.0
+self,accept,confirmed by both methods,528,1.0,2250.3,1630.8
+self,reject,not confirmed by background image,29,0.0,2421.8,1616.4
+self,reject,not confirmed by background image,10,0.0,563.5,1616.2
+self,reject,not confirmed by background image,74,0.0,844.6,1618.6
+self,reject,not confirmed by background image,4,0.0,829.5,1618.5
+self,accept,confirmed by both methods,7,1.0,2071.7,1618.6
+self,accept,confirmed by both methods,150,1.0,2133.8,1625.5
+self,accept,confirmed by both methods,902,1.0,1636.1,1634.0
+self,accept,confirmed by both methods,234,1.0,2409.3,1627.0
+self,reject,not confirmed by background image,42,0.0,1186.6,1624.1
+self,reject,not confirmed by background image,17,0.0,239.6,1624.1
+self,reject,not confirmed by background image,5,0.0,1177.8,1624.4
+self,accept,confirmed by both methods,12,1.0,2201.2,1630.6
+self,accept,confirmed by both methods,11,1.0,2382.6,1631.9
+self,accept,confirmed by both methods,54,1.0,2456.1,1632.3
+self,reject,not confirmed by background image,2,0.0,310.0,1632.5
+self,reject,not confirmed by background image,21,0.0,2213.6,1634.6
+self,accept,confirmed by both methods,324,0.765,1106.3,1643.6
+self,accept,confirmed by both methods,91,0.846,1667.4,1639.7
+self,reject,not confirmed by background image,49,0.0,2184.8,1639.0
+self,reject,not confirmed by background image,22,0.0,589.4,1636.0
+self,accept,confirmed by both methods,503,0.94,1164.6,1649.8
+self,accept,confirmed by both methods,793,1.0,1416.0,1649.7
+self,accept,confirmed by both methods,783,1.0,1497.7,1650.4
+self,reject,not confirmed by background image,48,0.333,2159.0,1639.8
+self,accept,confirmed by both methods,6,1.0,2195.5,1636.3
+self,reject,not confirmed by background image,5,0.0,2354.4,1638.2
+self,reject,not confirmed by background image,1,0.0,2480.0,1638.0
+self,accept,confirmed by both methods,151,0.795,2485.4,1645.3
+self,accept,confirmed by both methods,111,0.793,2147.8,1645.7
+self,reject,not confirmed by background image,22,0.0,2373.2,1642.6
+self,reject,not confirmed by background image,22,0.0,2442.5,1643.3
+self,accept,confirmed by both methods,42,0.738,2546.5,1644.0
+self,reject,not confirmed by background image,7,0.0,1267.4,1648.3
+self,reject,not confirmed by background image,2,0.0,2387.0,1647.5
+self,accept,confirmed by both methods,144,1.0,2192.0,1653.2
+self,accept,confirmed by both methods,7,1.0,2322.0,1648.7
+self,accept,confirmed by both methods,111,0.847,2559.7,1653.4
+self,reject,not confirmed by background image,10,0.0,1010.2,1650.0
+self,reject,not confirmed by background image,25,0.0,2419.0,1651.2
+self,reject,not confirmed by background image,20,0.0,1001.2,1653.0
+self,accept,confirmed by both methods,111,0.847,1528.3,1656.2
+self,reject,not confirmed by background image,2,0.0,1240.5,1651.0
+self,reject,not confirmed by background image,55,0.273,2532.8,1653.3
+self,accept,confirmed by both methods,84,0.726,1449.1,1657.5
+self,reject,not confirmed by background image,90,0.389,894.7,1658.2
+self,accept,confirmed by both methods,105,0.571,1045.0,1657.4
+self,accept,confirmed by both methods,163,1.0,2367.9,1660.4
+self,accept,confirmed by both methods,50,0.74,2411.4,1656.4
+self,accept,confirmed by both methods,1745,1.0,1858.9,1685.4
+self,accept,confirmed by both methods,679,1.0,2464.7,1673.5
+self,reject,not confirmed by background image,33,0.0,943.5,1658.0
+self,accept,confirmed by both methods,44,0.545,1440.6,1661.0
+self,accept,confirmed by both methods,60,0.617,1631.0,1659.0
+self,accept,confirmed by both methods,821,1.0,1740.2,1670.4
+self,accept,confirmed by both methods,115,0.765,2339.7,1661.3
+self,reject,not confirmed by background image,1,0.0,1537.0,1658.0
+self,accept,confirmed by both methods,916,1.0,2119.6,1673.5
+self,accept,confirmed by both methods,53,1.0,2296.8,1661.6
+self,reject,not confirmed by background image,12,0.0,2315.8,1658.9
+self,accept,confirmed by both methods,374,1.0,2404.7,1670.4
+self,accept,confirmed by both methods,46,0.87,1618.8,1662.8
+self,reject,not confirmed by background image,4,0.0,1660.5,1660.5
+self,accept,confirmed by both methods,515,1.0,2546.3,1673.5
+self,reject,not confirmed by background image,115,0.296,1219.6,1670.7
+self,accept,confirmed by both methods,34,1.0,2250.0,1666.5
+self,accept,confirmed by both methods,317,1.0,2223.3,1676.4
+self,reject,not confirmed by background image,73,0.247,1277.5,1670.9
+self,accept,confirmed by both methods,140,0.779,2078.5,1679.0
+self,reject,not confirmed by background image,5,0.0,2262.4,1668.8
+self,reject,not confirmed by background image,315,0.495,856.1,1678.4
+self,accept,confirmed by both methods,182,0.775,926.2,1677.1
+self,accept,confirmed by both methods,103,0.563,2289.3,1675.4
+self,accept,confirmed by both methods,422,1.0,2331.2,1682.0
+self,reject,not confirmed by background image,4,0.0,1253.5,1672.0
+self,reject,not confirmed by background image,43,0.349,1409.0,1675.3
+self,accept,confirmed by both methods,76,0.974,1769.4,1676.6
+self,accept,confirmed by both methods,73,0.959,1882.3,1677.0
+self,accept,confirmed by both methods,19,1.0,2612.4,1673.6
+self,accept,confirmed by both methods,49,0.653,1492.0,1675.7
+self,accept,confirmed by both methods,57,0.649,2090.2,1678.8
+self,reject,not confirmed by background image,297,0.401,774.1,1685.6
+self,reject,not confirmed by background image,10,0.0,1004.5,1676.0
+self,accept,confirmed by both methods,90,0.8,1396.4,1678.5
+self,reject,not confirmed by background image,33,0.242,1138.2,1678.0
+self,accept,confirmed by both methods,65,0.877,1479.5,1679.1
+self,accept,confirmed by both methods,98,0.796,1584.9,1682.2
+self,accept,confirmed by both methods,7,1.0,2190.3,1678.3
+self,accept,confirmed by both methods,139,0.849,1704.8,1683.6
+self,accept,confirmed by both methods,47,1.0,2267.3,1683.0
+self,accept,confirmed by both methods,15,1.0,2196.1,1680.1
+self,accept,confirmed by both methods,92,0.989,2629.2,1683.0
+self,reject,not confirmed by background image,6,0.0,1004.8,1680.8
+self,reject,not confirmed by background image,22,0.0,2649.6,1681.5
+self,accept,confirmed by both methods,30,1.0,2295.4,1684.1
+self,accept,confirmed by both methods,364,0.739,1029.3,1695.0
+self,reject,not confirmed by background image,4,0.0,1207.5,1682.5
+self,reject,not confirmed by background image,153,0.0,633.1,1688.9
+self,reject,not confirmed by background image,4,0.0,646.5,1684.5
+self,accept,confirmed by both methods,492,0.896,1227.5,1701.7
+self,accept,confirmed by both methods,645,1.0,1753.5,1705.2
+self,accept,confirmed by both methods,39,1.0,2188.9,1688.6
+self,reject,not confirmed by background image,3,0.0,2312.3,1686.3
+self,reject,not confirmed by background image,1,0.0,2371.0,1686.0
+self,reject,not confirmed by background image,2,0.0,2659.5,1686.0
+self,reject,not confirmed by background image,45,0.311,1114.0,1689.6
+self,accept,confirmed by both methods,49,0.592,955.3,1691.3
+self,accept,confirmed by both methods,77,1.0,2284.8,1692.2
+self,reject,not confirmed by background image,54,0.0,2174.2,1695.6
+self,accept,confirmed by both methods,564,1.0,1570.8,1711.0
+self,accept,confirmed by both methods,280,1.0,2648.6,1700.5
+self,accept,confirmed by both methods,62,0.597,1734.0,1695.3
+self,accept,confirmed by both methods,32,0.625,1845.9,1695.1
+self,accept,confirmed by both methods,561,1.0,2393.9,1709.5
+self,reject,not confirmed by background image,73,0.479,2102.3,1697.9
+self,accept,confirmed by both methods,112,0.625,2412.1,1697.4
+self,accept,confirmed by both methods,70,0.886,1720.9,1699.0
+self,accept,confirmed by both methods,56,0.857,2091.8,1698.9
+self,reject,not confirmed by background image,2,0.0,157.5,1697.0
+self,reject,not confirmed by background image,4,0.0,1762.5,1697.5
+self,accept,confirmed by both methods,227,0.758,1540.5,1704.1
+self,accept,confirmed by both methods,103,0.777,1649.9,1704.6
+self,reject,not confirmed by background image,65,0.462,1670.4,1702.6
+self,reject,not confirmed by background image,9,0.0,2185.3,1700.1
+self,reject,not confirmed by background image,480,0.483,835.0,1714.1
+self,reject,not confirmed by background image,11,0.0,1071.4,1701.5
+self,accept,confirmed by both methods,15,0.867,1079.0,1702.0
+self,accept,confirmed by both methods,51,0.902,2206.2,1703.8
+self,reject,not confirmed by background image,31,0.29,2594.1,1701.1
+self,accept,confirmed by both methods,48,0.875,1490.2,1704.6
+self,reject,not confirmed by background image,1,0.0,2244.0,1701.0
+self,reject,not confirmed by background image,9,0.0,1698.0,1704.0
+self,reject,not confirmed by background image,23,0.0,1483.4,1706.5
+self,accept,confirmed by both methods,624,1.0,2197.9,1718.5
+self,reject,not confirmed by background image,60,0.0,2284.3,1707.4
+self,accept,confirmed by both methods,622,1.0,2071.6,1713.8
+self,reject,not confirmed by background image,19,0.0,2613.4,1707.2
+self,reject,not confirmed by background image,2,0.0,1496.5,1706.0
+self,reject,not confirmed by background image,23,0.0,2269.9,1710.2
+self,reject,not confirmed by background image,35,0.0,2312.9,1710.4
+self,accept,confirmed by both methods,314,0.898,1099.5,1717.0
+self,accept,confirmed by both methods,409,0.667,1181.7,1723.1
+self,reject,not confirmed by background image,19,0.0,2582.3,1711.6
+self,accept,confirmed by both methods,341,1.0,2259.5,1725.0
+self,reject,not confirmed by background image,24,0.0,2325.9,1715.7
+self,accept,confirmed by both methods,2,1.0,2339.5,1713.0
+self,reject,not confirmed by background image,25,0.0,2306.1,1715.8
+self,reject,not confirmed by background image,33,0.424,2615.3,1716.6
+self,reject,not confirmed by background image,104,0.0,500.6,1720.8
+self,reject,not confirmed by background image,31,0.0,2535.1,1718.3
+self,reject,not confirmed by background image,28,0.0,2580.6,1718.5
+self,reject,not confirmed by background image,21,0.0,2727.4,1718.9
+self,reject,not confirmed by background image,42,0.405,1613.5,1721.8
+self,reject,not confirmed by background image,1,0.0,2493.0,1718.0
+self,accept,confirmed by both methods,1,1.0,2167.0,1719.0
+self,reject,not confirmed by background image,1,0.0,1457.0,1720.0
+self,accept,confirmed by both methods,279,0.767,2378.6,1732.1
+self,accept,confirmed by both methods,21,0.667,1451.7,1723.1
+self,accept,confirmed by both methods,46,0.717,2334.8,1724.9
+self,reject,not confirmed by background image,67,0.0,137.1,1726.9
+self,reject,not confirmed by background image,155,0.49,1132.5,1727.5
+self,reject,not confirmed by background image,5,0.0,2617.8,1722.4
+self,accept,confirmed by both methods,201,1.0,2301.0,1732.5
+self,reject,not confirmed by background image,2,0.0,2497.5,1723.0
+self,accept,confirmed by both methods,177,1.0,2527.2,1729.4
+self,reject,not confirmed by background image,37,0.378,2743.0,1727.4
+self,reject,not confirmed by background image,3,0.0,1069.0,1724.0
+self,accept,confirmed by both methods,75,0.787,2051.4,1730.0
+self,reject,not confirmed by background image,1,0.0,2570.0,1724.0
+self,reject,not confirmed by background image,11,0.0,2036.8,1726.5
+self,accept,confirmed by both methods,76,0.724,956.0,1730.5
+self,accept,confirmed by both methods,17,1.0,2151.9,1727.1
+self,accept,confirmed by both methods,217,1.0,2492.5,1734.6
+self,accept,confirmed by both methods,550,0.984,2596.1,1748.7
+self,accept,confirmed by both methods,111,0.91,2139.6,1733.1
+self,reject,not confirmed by background image,21,0.0,2730.4,1730.6
+self,reject,not confirmed by background image,17,0.0,2711.4,1733.3
+self,reject,not confirmed by background image,3,0.0,2250.7,1735.3
+self,accept,confirmed by both methods,808,1.0,2354.3,1759.6
+self,reject,not confirmed by background image,10,0.0,398.3,1738.7
+self,reject,not confirmed by background image,4,0.0,1238.5,1737.5
+self,accept,confirmed by both methods,2,1.0,2432.5,1737.0
+self,reject,not confirmed by background image,17,0.0,2440.8,1739.4
+self,accept,confirmed by both methods,484,0.855,2724.3,1749.8
+self,accept,confirmed by both methods,43,0.558,2114.8,1742.7
+self,reject,not confirmed by background image,125,0.0,409.7,1744.8
+self,accept,confirmed by both methods,68,1.0,2198.4,1743.9
+self,reject,not confirmed by background image,18,0.0,2413.6,1742.9
+self,accept,confirmed by both methods,49,0.898,2043.2,1743.8
+self,reject,not confirmed by background image,34,0.0,2433.3,1743.2
+self,accept,confirmed by both methods,118,1.0,2459.9,1745.5
+self,reject,not confirmed by background image,14,0.0,918.5,1743.8
+self,accept,confirmed by both methods,255,0.737,1275.9,1751.6
+self,reject,not confirmed by background image,8,0.0,2419.4,1744.8
+self,reject,not confirmed by background image,30,0.167,2216.2,1748.9
+self,accept,confirmed by both methods,107,0.879,2057.5,1750.9
+self,accept,confirmed by both methods,38,0.526,2125.8,1751.5
+self,reject,not confirmed by background image,13,0.0,2655.8,1748.5
+self,accept,confirmed by both methods,165,0.897,2174.5,1754.9
+self,reject,not confirmed by background image,34,0.0,2300.3,1752.0
+self,accept,confirmed by both methods,261,1.0,2428.8,1759.3
+self,accept,confirmed by both methods,84,0.714,2115.7,1755.8
+self,accept,confirmed by both methods,689,0.864,1159.1,1770.0
+self,accept,confirmed by both methods,103,0.689,1227.0,1757.1
+self,reject,not confirmed by background image,6,0.0,2663.0,1752.5
+self,reject,not confirmed by background image,75,0.0,667.9,1757.3
+self,reject,not confirmed by background image,13,0.0,1010.6,1755.6
+self,reject,not confirmed by background image,17,0.0,2226.4,1756.4
+self,reject,not confirmed by background image,25,0.0,2290.4,1755.9
+self,accept,confirmed by both methods,16,0.938,2507.6,1755.2
+self,reject,not confirmed by background image,71,0.169,380.7,1760.4
+self,reject,not confirmed by background image,3,0.0,1282.7,1756.7
+self,accept,confirmed by both methods,38,0.526,2081.5,1759.2
+self,reject,not confirmed by background image,15,0.0,2216.7,1757.5
+self,reject,not confirmed by background image,22,0.0,733.5,1758.6
+self,reject,not confirmed by background image,64,0.469,2249.1,1760.8
+self,accept,confirmed by both methods,170,0.976,2655.0,1763.6
+self,accept,confirmed by both methods,70,0.529,1057.4,1762.4
+self,reject,not confirmed by background image,1,0.0,2484.0,1759.0
+self,reject,not confirmed by background image,56,0.0,584.4,1763.5
+self,accept,confirmed by both methods,140,1.0,2282.9,1766.9
+self,accept,confirmed by both methods,14,1.0,2297.1,1762.1
+self,reject,not confirmed by background image,5,0.0,592.4,1762.8
+self,accept,confirmed by both methods,106,0.821,2070.3,1767.9
+self,accept,confirmed by both methods,131,0.855,2527.8,1770.3
+self,accept,confirmed by both methods,2,1.0,2253.5,1767.0
+self,accept,confirmed by both methods,1191,1.0,2149.7,1796.1
+self,accept,confirmed by both methods,391,1.0,2230.7,1782.4
+self,reject,not confirmed by background image,2,0.0,2227.0,1770.5
+self,reject,not confirmed by background image,33,0.424,2474.7,1772.2
+self,accept,confirmed by both methods,116,1.0,2408.0,1777.5
+self,accept,confirmed by both methods,68,0.838,1033.1,1776.4
+self,accept,confirmed by both methods,5,0.8,1018.8,1774.6
+self,reject,not confirmed by background image,26,0.0,363.2,1778.2
+self,reject,not confirmed by background image,255,0.0,719.1,1781.2
+self,reject,not confirmed by background image,33,0.0,2314.2,1779.8
+self,accept,confirmed by both methods,860,1.0,2501.1,1798.2
+self,accept,confirmed by both methods,1604,0.994,2028.7,1804.3
+self,reject,not confirmed by background image,26,0.0,883.9,1785.8
+self,reject,not confirmed by background image,64,0.281,935.1,1788.2
+self,reject,not confirmed by background image,127,0.465,538.0,1789.9
+self,accept,confirmed by both methods,383,0.825,1237.7,1802.3
+self,accept,confirmed by both methods,54,0.944,2250.6,1792.0
+self,accept,confirmed by both methods,31,1.0,2310.8,1790.7
+self,reject,not confirmed by background image,10,0.0,2279.5,1790.0
+self,reject,not confirmed by background image,8,0.0,2425.5,1789.5
+self,reject,not confirmed by background image,4,0.0,990.5,1793.5
+self,reject,not confirmed by background image,22,0.0,605.6,1796.5
+self,accept,confirmed by both methods,225,1.0,2264.3,1803.8
+self,reject,not confirmed by background image,100,0.14,1118.3,1802.1
+self,accept,confirmed by both methods,161,1.0,2415.8,1800.2
+self,accept,confirmed by both methods,256,0.754,1283.7,1802.7
+self,accept,confirmed by both methods,3,1.0,2282.0,1796.0
+self,accept,confirmed by both methods,22,1.0,2302.5,1802.2
+self,reject,not confirmed by background image,38,0.132,2389.4,1803.5
+self,reject,not confirmed by background image,13,0.0,966.3,1803.0
+self,reject,not confirmed by background image,26,0.0,1083.1,1805.2
+self,reject,not confirmed by background image,10,0.0,1968.8,1804.5
+self,accept,confirmed by both methods,118,0.61,958.9,1810.0
+self,accept,confirmed by both methods,72,0.917,2379.9,1807.7
+self,reject,not confirmed by background image,13,0.0,1074.3,1807.0
+self,reject,not confirmed by background image,25,0.0,1015.7,1810.2
+self,reject,not confirmed by background image,162,0.0,522.6,1816.3
+self,accept,confirmed by both methods,168,0.893,988.1,1819.0
+self,accept,confirmed by both methods,480,0.704,47.4,1824.8
+self,accept,confirmed by both methods,59,0.966,2221.3,1817.3
+self,reject,not confirmed by background image,7,0.0,2280.9,1819.3
+self,accept,confirmed by both methods,5,1.0,2457.2,1819.0
+self,reject,not confirmed by background image,127,0.126,1173.7,1826.0
+self,accept,confirmed by both methods,59,0.678,2301.7,1822.8
+self,accept,confirmed by both methods,554,1.0,2362.2,1831.9
+self,accept,confirmed by both methods,89,0.596,2105.3,1824.2
+self,reject,not confirmed by background image,43,0.395,2201.1,1823.8
+self,accept,confirmed by both methods,41,0.634,1080.4,1825.4
+self,accept,confirmed by both methods,221,0.552,819.5,1828.2
+self,accept,confirmed by both methods,325,1.0,2303.8,1833.0
+self,accept,confirmed by both methods,168,0.863,2469.1,1830.6
+self,reject,not confirmed by background image,131,0.0,1276.1,1830.4
+self,reject,not confirmed by background image,8,0.0,2427.5,1826.5
+self,reject,not confirmed by background image,72,0.486,1131.7,1830.3
+self,accept,confirmed by both methods,152,0.743,2259.8,1834.2
+self,reject,not confirmed by background image,45,0.489,2435.1,1830.3
+self,reject,not confirmed by background image,81,0.0,646.5,1831.1
+self,reject,not confirmed by background image,70,0.371,1103.1,1831.2
+self,reject,not confirmed by background image,15,0.0,2087.7,1829.5
+self,accept,confirmed by both methods,77,0.805,2209.0,1834.4
+self,accept,confirmed by both methods,42,0.762,2127.9,1833.4
+self,reject,not confirmed by background image,15,0.0,2427.4,1832.1
+self,reject,not confirmed by background image,4,0.0,655.5,1832.5
+self,reject,not confirmed by background image,31,0.0,2118.8,1834.2
+self,reject,not confirmed by background image,59,0.441,2675.0,1835.3
+self,accept,confirmed by both methods,188,0.84,950.6,1836.6
+self,accept,confirmed by both methods,18,0.889,2092.3,1835.1
+self,accept,confirmed by both methods,57,0.93,2562.9,1835.8
+self,reject,not confirmed by background image,30,0.133,1327.3,1837.2
+self,reject,not confirmed by background image,50,0.08,1983.8,1837.2
+self,accept,confirmed by both methods,36,0.667,2198.5,1837.1
+self,accept,confirmed by both methods,18,1.0,2085.1,1837.1
+self,reject,not confirmed by background image,11,0.0,2157.2,1837.0
+self,accept,confirmed by both methods,25,0.76,1971.4,1837.8
+self,reject,not confirmed by background image,11,0.0,2176.7,1838.3
+self,reject,not confirmed by background image,5,0.0,2096.8,1838.6
+self,reject,not confirmed by background image,1,0.0,48.0,1839.0
+self,reject,not confirmed by background image,3,0.0,361.0,1839.0
+reference,reject,seen only with background image,2,0.0,1048.5,76.0
+reference,reject,seen only with background image,2,0.0,2800.5,230.0
+reference,reject,seen only with background image,5,0.0,1071.8,422.6
+reference,reject,seen only with background image,2,0.0,2560.5,451.0
+reference,reject,seen only with background image,8,0.0,2579.9,456.9
+reference,reject,seen only with background image,1,0.0,2427.0,476.0
+reference,reject,seen only with background image,1,0.0,2623.0,494.0
+reference,reject,seen only with background image,4,0.0,2546.5,509.5
+reference,reject,seen only with background image,5,0.0,2616.6,516.8
+reference,reject,seen only with background image,5,0.0,2349.8,521.6
+reference,reject,seen only with background image,3,0.0,2470.0,545.0
+reference,reject,seen only with background image,19,0.421,2452.2,547.8
+reference,reject,seen only with background image,4,0.0,2678.0,549.8
+reference,reject,seen only with background image,2,0.0,2337.5,574.0
+reference,reject,seen only with background image,5,0.0,2492.2,579.4
+reference,reject,seen only with background image,2,0.0,2449.5,595.5
+reference,reject,seen only with background image,3,0.0,2627.3,598.7
+reference,reject,seen only with background image,10,0.0,2534.2,605.5
+reference,reject,seen only with background image,8,0.0,2421.5,605.5
+reference,reject,seen only with background image,5,0.0,2440.0,610.2
+reference,reject,seen only with background image,6,0.0,2599.2,637.3
+reference,reject,seen only with background image,26,0.385,2512.6,670.3
+reference,reject,seen only with background image,5,0.0,2427.0,687.0
+reference,reject,seen only with background image,2,0.0,2416.5,697.0
+reference,reject,seen only with background image,3,0.0,2543.3,697.7
+reference,reject,seen only with background image,20,0.0,2472.2,701.0
+reference,reject,seen only with background image,12,0.0,2540.2,706.7
+reference,reject,seen only with background image,4,0.0,2598.0,720.5
+reference,reject,seen only with background image,2,0.0,2370.5,738.0
+reference,reject,seen only with background image,5,0.0,2457.8,762.4
+reference,reject,seen only with background image,4,0.0,2513.5,777.5
+reference,reject,seen only with background image,13,0.308,2603.4,802.3
+reference,reject,seen only with background image,1,0.0,2610.0,803.0
+reference,reject,seen only with background image,1,0.0,938.0,861.0
+reference,reject,seen only with background image,7,0.0,2388.3,868.4
+reference,reject,seen only with background image,2,0.0,2451.5,872.0
+reference,reject,seen only with background image,2,0.0,2630.0,918.5
+reference,reject,seen only with background image,3,0.0,2436.3,1085.3
+reference,reject,seen only with background image,44,0.0,2952.0,1120.3
+reference,reject,seen only with background image,71,0.296,2691.0,1180.0
+reference,reject,seen only with background image,4,0.0,2490.5,1185.5
+reference,reject,seen only with background image,1,0.0,2363.0,1282.0
+reference,reject,seen only with background image,3,0.0,2394.7,1354.7
+reference,reject,seen only with background image,2,0.0,2368.5,1363.0
+reference,reject,seen only with background image,4,0.0,2339.0,1418.5
+reference,reject,seen only with background image,5,0.0,2409.0,1437.0
+reference,reject,seen only with background image,7,0.0,2229.7,1450.6
+reference,reject,seen only with background image,2,0.0,2272.5,1456.0
+reference,reject,seen only with background image,5,0.0,2283.2,1475.6
+reference,reject,seen only with background image,8,0.0,2350.4,1497.9
+reference,reject,seen only with background image,5,0.0,2386.4,1498.2
+reference,reject,seen only with background image,8,0.0,2423.2,1504.2
+reference,reject,seen only with background image,6,0.0,2331.2,1545.8
+reference,reject,seen only with background image,3,0.0,2350.7,1560.3
+reference,reject,seen only with background image,2,0.0,2479.5,1563.5
+reference,reject,seen only with background image,27,0.259,2412.4,1568.6
+reference,reject,seen only with background image,22,0.364,2311.0,1579.4
+reference,reject,seen only with background image,1,0.0,2383.0,1591.0
+reference,reject,seen only with background image,1,0.0,1669.0,1645.0
+reference,reject,seen only with background image,2,0.0,2294.5,1646.0
+reference,reject,seen only with background image,35,0.486,2320.2,1649.4
+reference,reject,seen only with background image,1,0.0,2398.0,1647.0
+reference,reject,seen only with background image,7,0.0,2228.3,1652.0
+reference,reject,seen only with background image,24,0.333,2340.1,1712.6
+reference,reject,seen only with background image,1,0.0,2460.0,1731.0
+reference,reject,seen only with background image,8,0.375,2430.6,1736.6
+reference,reject,seen only with background image,4,0.0,2233.5,1741.5
+reference,reject,seen only with background image,1,0.0,2488.0,1758.0
+reference,reject,seen only with background image,2,0.0,2301.0,1786.5
+reference,reject,seen only with background image,27,0.0,2352.4,1794.0
+reference,reject,seen only with background image,3,0.0,2374.3,1797.3

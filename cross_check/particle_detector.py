@@ -75,7 +75,7 @@ def load_background(image_path, blur_sigma=1.0):
     return filters.gaussian(gray, sigma=blur_sigma, preserve_range=True)
 
 
-def segment_particles(gray, min_size=4, blur_sigma=1.0, background=None,
+def segment_particles(gray, min_size=1, blur_sigma=1.0, background=None,
                        local_bg_sigma=120, sensitivity=6.0, return_deviation=False):
     """
     If return_deviation=True, returns (mask, signed_deviation, threshold)

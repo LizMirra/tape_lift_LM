@@ -10,6 +10,12 @@ IN LIFT ORDER (lift 1 first):
         results/IMG00187/IMG00187_particle_count_with_sizes.csv \\
         -labels "Lift 1" "Lift 2" "Lift 3" -out efficiency/
 
+    python lift_efficiency.py \\
+        images/nov23/dust/results\IMG00564\IMG00564_particle_count_with_sizes.csv\\
+        images/nov23/dust/IMG00565_particle_count_with_sizes.csv\\
+        images/nov23/dust/IMG00568_particle_count_with_sizes.csv\\
+        -labels "Lift 1" "Lift 2" "Lift 3" -out efficiency/nov23
+
 dust_lift.py writes the run info (analysed area, scale, sensitivity, min size,
 background image...) as '# key,value' lines at the top of each CSV; this script
 reads the analysed area from there. For older CSVs without those lines, lifts are

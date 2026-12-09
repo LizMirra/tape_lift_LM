@@ -4,7 +4,7 @@ embedded scale metadata.
 
 Workflow per image:
 1. Read the JPG's pixel dimensions.
-2. Crop off the ruler strip (and anything else) from the top/bottom.
+2. Crop off the ruler strip (and anything else) from any edge.
 3. Compute micrometers-per-pixel from a manually supplied ruler
    measurement, or use a value you already know.
 4. Detect particles automatically (contrast-deviation threshold -- see
@@ -46,11 +46,15 @@ from particle_size_converter import ParticleSizeConverter
 from overlay_and_label import ParticleOverlay
 
 
-def crop_ruler(image_path, crop_top=0, crop_bottom=0):
+def crop_ruler(image_path, crop_top=0, crop_bottom=0, crop_left=0, crop_right=0):
     """Crop the ruler strip (and anything else) off the image; returns temp path + new size."""
     img = Image.open(image_path)
     width, height = img.size
-    box = (0, crop_top, width, height - crop_bottom)
+    if min(crop_top, crop_bottom, crop_left, crop_right) < 0:
+        raise ValueError("Crop values can't be negative.")
+    if crop_left + crop_right >= width or crop_top + crop_bottom >= height:
+        raise ValueError(f"Crop values remove all of '{image_path}' ({width}x{height} px).")
+    box = (crop_left, crop_top, width - crop_right, height - crop_bottom)
     cropped = img.crop(box)
     root, ext = os.path.splitext(image_path)
     cropped_path = f"{root}_cropped_temp{ext}"
@@ -59,9 +63,10 @@ def crop_ruler(image_path, crop_top=0, crop_bottom=0):
 
 
 def analyze_image(image_path, save_location, scale_mode, scale_value, crop_top, crop_bottom,
-                   spec_path='specification.csv', min_particle_size=4, background_image_path=None,
+                   spec_path='specification.csv', min_particle_size=1, background_image_path=None,
                    local_bg_sigma=120, sensitivity=6.0, cross_check_on=False,
-                   big_diameter_um=50.0, min_agreement=0.5, min_agreement_big=0.0):
+                   big_diameter_um=50.0, min_agreement=0.5, min_agreement_big=0.0,
+                   crop_left=0, crop_right=0):
 
     file_name = os.path.splitext(os.path.basename(image_path))[0]
     out_dir = os.path.join(save_location, file_name)
@@ -78,15 +83,17 @@ def analyze_image(image_path, save_location, scale_mode, scale_value, crop_top, 
     else:
         scale_um_per_pixel = scale_value
 
-    cropped_path, (cropped_w, cropped_h) = crop_ruler(image_path, crop_top, crop_bottom)
-    print(f"Cropped image size (ruler removed): {cropped_w} x {cropped_h} px")
+    cropped_path, (cropped_w, cropped_h) = crop_ruler(
+        image_path, crop_top, crop_bottom, crop_left, crop_right)
+    print(f"Cropped image size (after cropping): {cropped_w} x {cropped_h} px")
 
     # --- Optional background reference photo (cropped the same way, so
     #     it lines up pixel-for-pixel with the image being analyzed) ---
     background = None
     cropped_bg_path = None
     if background_image_path is not None:
-        cropped_bg_path, (bg_w, bg_h) = crop_ruler(background_image_path, crop_top, crop_bottom)
+        cropped_bg_path, (bg_w, bg_h) = crop_ruler(
+            background_image_path, crop_top, crop_bottom, crop_left, crop_right)
         if (bg_w, bg_h) != (cropped_w, cropped_h):
             if os.path.exists(cropped_bg_path):
                 os.remove(cropped_bg_path)
@@ -158,6 +165,8 @@ def analyze_image(image_path, save_location, scale_mode, scale_value, crop_top, 
         ('original_height_px', height_px),
         ('crop_top_px', crop_top),
         ('crop_bottom_px', crop_bottom),
+        ('crop_left_px', crop_left),
+        ('crop_right_px', crop_right),
         ('analyzed_width_px', cropped_w),
         ('analyzed_height_px', cropped_h),
         ('scale_um_per_px', f"{scale_um_per_pixel:.6f}"),
@@ -252,7 +261,9 @@ def main():
                         help='Path to specification CSV (default: specification.csv in cwd)')
     parser.add_argument('-crop-top', type=int, default=0, help='Pixels to crop off the top (ruler strip)')
     parser.add_argument('-crop-bottom', type=int, default=0, help='Pixels to crop off the bottom')
-    parser.add_argument('-min-size', type=int, default=4,
+    parser.add_argument('-crop-left', type=int, default=0, help='Pixels to crop off the left')
+    parser.add_argument('-crop-right', type=int, default=0, help='Pixels to crop off the right')
+    parser.add_argument('-min-size', type=int, default=1,
                         help='Minimum particle size in pixels; raise this if noise is being counted as particles')
     parser.add_argument('-background-img', default=None,
                         help='Optional path to a clean reference photo of the same tape with no dust '
@@ -341,7 +352,8 @@ def main():
                      local_bg_sigma=args.bg_sigma, sensitivity=args.sensitivity,
                      cross_check_on=args.cross_check, big_diameter_um=args.big_diameter_um,
                      min_agreement=args.min_agreement,
-                     min_agreement_big=args.min_agreement_big)
+                     min_agreement_big=args.min_agreement_big,
+                     crop_left=args.crop_left, crop_right=args.crop_right)
 
 
 if __name__ == '__main__':

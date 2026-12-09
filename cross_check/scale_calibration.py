@@ -1,17 +1,9 @@
 """
 Determine real-world scale (micrometers per pixel) for microscope images
 that don't carry embedded metadata
-
-Two ways to get the scale:
-1. Manual (default, no display needed): you already know how many pixels
-   correspond to a known real-world distance (e.g. you measured it in an
-   image viewer, or the ruler spans the image's full width at a known
-   length). Use compute_scale().
-2. Interactive (needs a display, run this on your own machine, not headless):
-   click two points on the ruler in a popup window, then type in the
-   real-world distance between them. Use interactive_calibration().
 """
 from PIL import Image
+import sys
 
 
 def get_image_dimensions(image_path):
@@ -99,3 +91,8 @@ def interactive_calibration(image_path):
         f"Enter the real-world distance between those two points (mm): "
     ))
     return compute_scale(real_length_mm, pixel_length)
+
+if __name__ == "__main__":
+    image_file = sys.argv[1] if len(sys.argv) > 1 else "path/to/your_image.jpg"
+    um_per_px = interactive_calibration(image_file)
+    print(f"Scale: {um_per_px:.4f} micrometers/pixel")

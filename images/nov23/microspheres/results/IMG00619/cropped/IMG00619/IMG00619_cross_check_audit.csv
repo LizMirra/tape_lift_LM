@@ -1,0 +1,25 @@
+Origin,Decision,Reason,Area_px,Agreement,CentroidX,CentroidY
+self,accept,big particle (self outline used),4394,0.905,48.5,36.0
+self,accept,confirmed by both methods,84,0.881,14.1,1.7
+self,reject,not confirmed by background image,5,0.0,44.4,0.2
+self,accept,confirmed by both methods,6,1.0,78.7,9.5
+self,reject,not confirmed by background image,18,0.0,8.5,42.0
+reference,reject,seen only with background image,50,0.0,97.3,28.5
+reference,reject,seen only with background image,3,0.0,230.3,29.7
+reference,reject,seen only with background image,14,0.0,106.5,36.3
+reference,reject,seen only with background image,4,0.0,104.5,51.5
+reference,reject,seen only with background image,2,0.0,187.5,62.0
+reference,reject,seen only with background image,11,0.0,17.2,64.8
+reference,reject,seen only with background image,2,0.0,76.5,69.0
+reference,reject,seen only with background image,1,0.0,228.0,116.0
+reference,reject,seen only with background image,8,0.0,129.0,118.5
+reference,reject,seen only with background image,1,0.0,214.0,121.0
+reference,reject,seen only with background image,2,0.0,198.0,125.5
+reference,reject,seen only with background image,2,0.0,56.5,148.0
+reference,reject,seen only with background image,3,0.0,79.0,164.0
+reference,reject,seen only with background image,4,0.0,121.5,185.5
+reference,reject,seen only with background image,6,0.0,239.0,192.5
+reference,reject,seen only with background image,2,0.0,253.0,193.5
+reference,reject,seen only with background image,12,0.0,176.5,203.5
+reference,reject,seen only with background image,12,0.0,227.5,207.5
+reference,reject,seen only with background image,14,0.0,190.7,211.5

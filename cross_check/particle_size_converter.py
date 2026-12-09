@@ -1,7 +1,5 @@
 """
-Convert particle measurements from pixels to micrometers using a manually
-supplied scale, instead of parsing a Leica XML metadata file (the new
-microscope's JPGs don't carry that metadata).
+Convert particle measurements from pixels to micrometers using a manually.
 """
 
 

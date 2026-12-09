@@ -33,9 +33,10 @@ class ParticleOverlay:
         """
         img = Image.open(original_image_path).convert('RGB')
         draw = ImageDraw.Draw(img)
+        outline = True
 
         # Candidates thrown out by the cross-check, in cyan (drawn first so kept ones sit on top)
-        if rejected_mask is not None:
+        if rejected_mask is not None and outline==True:
             for contour in measure.find_contours(rejected_mask.astype(float), 0.5):
                 pts = [(x, y) for y, x in contour]
                 if len(pts) > 1:
